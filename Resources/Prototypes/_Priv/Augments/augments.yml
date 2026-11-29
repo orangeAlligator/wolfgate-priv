@@ -50,12 +50,13 @@
   organ: POrganCyberStomach
   price: 5000
 
-- type: wgAugment
-  id: PAugmentCyberKidneys
-  name: p-augment-cyber-kidneys
-  desc: p-augment-cyber-kidneys-desc
-  icon: { sprite: _HL/Mobs/Species/Synth/organs.rsi, state: kidneys }
-  slot: Kidneys # PRIV - kidneys aren't in the augment list sorry these are admeme
-  kind: Organ
-  organ: POrganCyberKidneys
-  price: 5000
+ ## PRIV - Kidneys aren't implemented in the aug menu, commenting this out so it stops throwing errors
+#- type: wgAugment
+#  id: PAugmentCyberKidneys
+#  name: p-augment-cyber-kidneys
+#  desc: p-augment-cyber-kidneys-desc
+#  icon: { sprite: _HL/Mobs/Species/Synth/organs.rsi, state: kidneys }
+#  slot: Kidneys
+#  kind: Organ
+#  organ: POrganCyberKidneys
+#  price: 5000

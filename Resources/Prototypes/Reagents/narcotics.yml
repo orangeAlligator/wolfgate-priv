@@ -497,7 +497,7 @@
           shouldHave: false
         - !type:ReagentThreshold
           reagent: Nocturine
-          min: 18 # Mono
+          min: 8 # Priv
         key: ForcedSleep
         component: ForcedSleeping
         refresh: true # WOLFGATE(WolfChem): held while it is in the blood instead of piling up each tick
@@ -686,4 +686,3 @@
         type: Add
         time: 5
         refresh: true # WOLFGATE(WolfChem): held while it is in the blood instead of piling up each tick
- 

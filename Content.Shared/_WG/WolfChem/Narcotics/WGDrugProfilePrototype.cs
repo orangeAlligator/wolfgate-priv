@@ -17,6 +17,7 @@ public enum WGDrugFamily : byte
     Cannabinoid,
     Combat,
     Nicotine,
+    Aphrodisiac,
 }
 
 /// <summary>Special behaviours a tier can switch on, handled by the systems that own them.</summary>

@@ -1,6 +1,6 @@
 - type: entity
   parent: ClothingNeckCollarBase # Floof - reparented
-  id: ClothingNeckBellCollar
+  id: PClothingNeckBellCollar
   name: bell collar
   description: Collar for the most annoying people around!
   components:
