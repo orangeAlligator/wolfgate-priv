@@ -50,3 +50,120 @@
     program: p-neuroware-aphrodisiac
     banner: p-neuroware-aphrodisiac-banner
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
+
+- type: wgDrugProfile # philterex makes you sleepy
+  id: Philterex
+  family: Aphrodisiac
+  legal: false
+  decay: 0.02
+  rushGain: 2
+  overdoseHalfLife: 120
+  dependenceGain: 0.001
+  tiers:
+  - min: 1
+    overlay: 0.45
+    speed: 0.95
+    statusEffects:
+    - key: Drowsiness
+      component: Drowsiness
+    effects:
+    - !type:PopupMessage
+      probability: 0.05
+      messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3, p-drug-popup-aphrodisiac-14 ]
+  - min: 10
+    overlay: 0.75
+    speed: 0.80
+    statusEffects:
+    - key: Drowsiness
+      component: Drowsiness
+    effects:
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-4, p-drug-popup-aphrodisiac-5, p-drug-popup-aphrodisiac-6, p-drug-popup-aphrodisiac-10, p-drug-popup-aphrodisiac-12 ]
+  - min: 18
+    overlay: 1
+    speed: 0.70
+    statusEffects:
+    - key: Drowsiness
+      component: Drowsiness
+    effects:
+    - !type:GenericStatusEffect
+      probability: 0.01
+      key: ForcedSleep
+      component: ForcedSleeping
+      time: 1
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-7, p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-11, p-drug-popup-aphrodisiac-12, p-drug-popup-aphrodisiac-15 ]
+  crash:
+    after: 15
+    duration: 60
+    perSecondAbove: 0.2
+    overlay: 0.6
+    stamina: 2
+    effects:
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-crash-1, p-drug-popup-aphrodisiac-crash-2, p-drug-popup-aphrodisiac-crash-3 ]
+  neuroware:
+    amount: 10
+    program: p-neuroware-aphrodisiac
+    banner: p-neuroware-aphrodisiac-banner
+    faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
+
+- type: wgDrugProfile # libidinozenithine strains the heart, more on OD
+  id: Libidinozenithine
+  family: Aphrodisiac
+  legal: true
+  decay: 0.02
+  rushGain: 2
+  overdoseHalfLife: 120
+  dependenceGain: 0.001
+  tiers:
+  - min: 1
+    overlay: 0.45
+    effects:
+    - !type:PopupMessage
+      probability: 0.05
+      messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3 ]
+  - min: 5
+    speed: 1.05
+    overlay: 0.75
+    effects:
+    - !type:WGStrainHeart
+      amount: 0.01
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-4, p-drug-popup-aphrodisiac-5, p-drug-popup-aphrodisiac-6, p-drug-popup-aphrodisiac-16, p-drug-popup-aphrodisiac-17 ]
+  - min: 12
+    speed: 1.1
+    overlay: 1
+    effects:
+    - !type:Jitter
+      amplitude: 1
+      frequency: 10
+    - !type:WGStrainHeart
+      amount: 0.05
+    - !type:HealthChange
+      damage:
+        types:
+          Asphyxiation: 1
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-9, p-drug-popup-aphrodisiac-18 ]
+  crash:
+    speed: 0.80
+    after: 60
+    duration: 60
+    perSecondAbove: 0.2
+    overlay: 0.6
+    stamina: 1
+    effects:
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-aphrodisiac-crash-1, p-drug-popup-aphrodisiac-crash-2, p-drug-popup-aphrodisiac-crash-3 ]
+  neuroware:
+    amount: 10
+    program: p-neuroware-aphrodisiac
+    banner: p-neuroware-aphrodisiac-banner
+    faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]

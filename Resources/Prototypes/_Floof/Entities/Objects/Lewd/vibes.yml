@@ -9,10 +9,11 @@
       Steel: 25
   - type: StaticPrice
     price: 100
-  - type: ItemToggle
-  - type: ItemToggleActiveSound
-    activeSound:
-      path: /Audio/_Floof/Lewd/vibrate_loop.ogg
+  ## SOUND NOT ACTUALLY ADDED AND I'M LAZY SO I'M JUST COMMENTING IT OUT SO IT STOPS THROWING ERRORS
+  #- type: ItemToggle
+  #- type: ItemToggleActiveSound
+  #  activeSound:
+  #    path: /Audio/_Floof/Lewd/vibrate_loop.ogg
   - type: UseDelay
     delay: 1.0
   - type: Appearance

@@ -1,0 +1,99 @@
+## actual reagents
+
+- type: reagent
+  id: Pomelustine
+  name: p-reagent-name-pomelustine
+  group: Narcotics
+  desc: p-reagent-desc-pomelustine
+  physicalDesc: reagent-physical-desc-sticky
+  flavor: fruity
+  color: "#4b012c"
+  pricePerUnit: 8
+  metabolisms:
+    Narcotic:
+      metabolismRate: 0.05
+      effects:
+      - !type:WGDose
+        profile: Pomelustine
+        perUnit: 1
+
+- type: reagent
+  id: Philterex
+  name: p-reagent-name-philterex
+  group: Narcotics
+  desc: p-reagent-desc-philterex
+  physicalDesc: reagent-physical-desc-syrupy
+  flavor: sweet
+  color: "#ae0072"
+  pricePerUnit: 10
+  metabolisms:
+    Narcotic:
+      metabolismRate: 0.02
+      effects:
+      - !type:WGDose
+        profile: Philterex
+        perUnit: 1
+
+- type: reagent
+  id: Libidinozenithine
+  name: p-reagent-name-libidino
+  group: Narcotics
+  desc: p-reagent-desc-libidino
+  physicalDesc: reagent-physical-desc-milky
+  flavor: spooky
+  color: "#c90084"
+  pricePerUnit: 50
+  metabolisms:
+    Narcotic:
+      metabolismRate: 0.01
+      effects:
+      - !type:WGDose
+        profile: Libidinozenithine
+        perUnit: 1
+
+## container prototypes for spawning in
+
+- type: entity
+  parent: WGVialNarcoticBase
+  id: PVialPomelustine
+  suffix: Pomelustine
+  components:
+  - type: Label
+    currentLabel: p-reagent-name-pomelustine
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 10
+        reagents:
+        - ReagentId: Pomelustine
+          Quantity: 10
+
+- type: entity
+  parent: WGVialNarcoticBase
+  id: PVialPhilterex
+  suffix: Philterex
+  components:
+  - type: Label
+    currentLabel: p-reagent-name-philterex
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 10
+        reagents:
+        - ReagentId: Philterex
+          Quantity: 10
+
+- type: entity
+  parent: WGVialNarcoticBase
+  id: PVialLibidinozenithine
+  suffix: Libidinozenithine
+  components:
+  - type: Label
+    currentLabel: p-reagent-name-libidino
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 10
+        reagents:
+        - ReagentId: Libidinozenithine
+          Quantity: 10

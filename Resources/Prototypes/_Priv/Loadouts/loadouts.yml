@@ -32,7 +32,7 @@
   id: ClothingNeckBellCollar
   price: 0
   equipment:
-    slot: ClothingNeckBellCollar
+    slot: PClothingNeckBellCollar
 
 - type: loadout
   id: PClothingNeckBellCollar

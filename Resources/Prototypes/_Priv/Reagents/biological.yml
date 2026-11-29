@@ -1,13 +1,13 @@
 - type: reagent
   parent: Ammonia
   id: Urine
-  name: Urine
+  name: reagent-name-urine
   group: Biological
-  desc: Piss
-  flavor: urineflavor
+  desc: reagent-desc-urine
+  flavor: urine
   color: "#D2C82A"
   recognizable: true
-  physicalDesc: piss
+  physicalDesc: reagent-physical-desc-shiny
   footstepSound:
     collection: FootstepBlood
     params:
