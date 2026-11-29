@@ -35,3 +35,33 @@
     contents:
     - id: PillSamhain
       amount: 10
+
+- type: entity
+  name: pill
+  suffix: Hyposerizine
+  parent: Pill
+  id: PillHyposerizine
+  components:
+  - type: Pill
+    pillType: 17
+  - type: Sprite
+    state: pill18
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Hyposerizine
+          Quantity: 10
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterHyposerizine
+  suffix: Hyposerizine
+  components:
+  - type: Label
+    currentLabel: p-reagent-name-hyposerizine
+  - type: StorageFill
+    contents:
+    - id: PillHyposerizine
+      amount: 10

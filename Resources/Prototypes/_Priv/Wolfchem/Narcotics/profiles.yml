@@ -36,10 +36,10 @@
       probability: 0.06
       messages: [ p-drug-popup-aphrodisiac-7, p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-9 ]
   crash:
-    after: 60
-    duration: 60
+    after: 15
+    duration: 30
     perSecondAbove: 0.2
-    overlay: 0.6
+    overlay: 0.1
     stamina: 1
     effects:
     - !type:PopupMessage
@@ -63,9 +63,6 @@
   - min: 1
     overlay: 0.45
     speed: 0.95
-    statusEffects:
-    - key: Drowsiness
-      component: Drowsiness
     effects:
     - !type:PopupMessage
       probability: 0.05
@@ -73,9 +70,6 @@
   - min: 10
     overlay: 0.75
     speed: 0.80
-    statusEffects:
-    - key: Drowsiness
-      component: Drowsiness
     effects:
     - !type:PopupMessage
       probability: 0.06
@@ -97,9 +91,9 @@
       messages: [ p-drug-popup-aphrodisiac-7, p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-11, p-drug-popup-aphrodisiac-12, p-drug-popup-aphrodisiac-15 ]
   crash:
     after: 15
-    duration: 60
+    duration: 30
     perSecondAbove: 0.2
-    overlay: 0.6
+    overlay: 0.1
     stamina: 2
     effects:
     - !type:PopupMessage
@@ -153,17 +147,42 @@
       messages: [ p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-9, p-drug-popup-aphrodisiac-18 ]
   crash:
     speed: 0.80
-    after: 60
-    duration: 60
+    after: 15
+    duration: 30
     perSecondAbove: 0.2
-    overlay: 0.6
+    overlay: 0.1
     stamina: 1
     effects:
     - !type:PopupMessage
       probability: 0.06
       messages: [ p-drug-popup-aphrodisiac-crash-1, p-drug-popup-aphrodisiac-crash-2, p-drug-popup-aphrodisiac-crash-3 ]
   neuroware:
-    amount: 10
+    amount: 5
     program: p-neuroware-aphrodisiac
     banner: p-neuroware-aphrodisiac-banner
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
+
+- type: wgDrugProfile
+  id: Urine
+  family: Aphrodisiac
+  legal: true
+  decay: 0.5
+  rushGain: 1
+  overdoseHalfLife: 40
+  dependenceGain: 0.001
+  tiers:
+  - min: 10
+    overlay: 0.05
+    effects:
+    - !type:PopupMessage
+      probability: 0.005
+      messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3 ]
+  crash:
+    after: 15
+    duration: 15
+    perSecondAbove: 0.2
+    overlay: 0.01
+    effects:
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ p-drug-popup-aphrodisiac-crash-3 ]

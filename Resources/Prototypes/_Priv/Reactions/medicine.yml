@@ -1,0 +1,10 @@
+- type: reaction
+  id: Hyposerizine
+  minTemp: 310
+  reactants:
+    Aluminium: # i wonder why the reagent won't load! fucking europeans
+      amount: 1
+    Ethylredoxrazine:
+      amount: 1
+  products:
+    Hyposerizine: 2

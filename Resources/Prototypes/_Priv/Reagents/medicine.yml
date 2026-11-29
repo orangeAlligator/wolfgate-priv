@@ -1,0 +1,17 @@
+- type: reagent
+  id: Hyposerizine
+  name: p-reagent-name-hyposerizine
+  group: Medicine
+  desc: p-reagent-desc-hyposerizine
+  physicalDesc: reagent-physical-desc-cloudy
+  flavor: medicine
+  color: "#6F8BA3"
+  metabolisms:
+    Medicine:
+      metabolismRate: 0.5
+      effects:
+      # WOLFGATE(WolfChem) START: Dylovene flushes combat drugs, Redline and Anvil
+      - !type:WGClearIntoxication
+        family: Aphrodisiac
+        amount: 2
+      # WOLFGATE END

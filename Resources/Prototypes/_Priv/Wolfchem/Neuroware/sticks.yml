@@ -1,6 +1,6 @@
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickPomelustine
+  id: PNeurowareStickPomelustine
   components:
   - type: Sprite
     layers:
@@ -10,12 +10,14 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-pomelustine
   - type: WGNeurowareStick
     profile: Pomelustine
 
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickPhilterex
+  id: PNeurowareStickPhilterex
   components:
   - type: Sprite
     layers:
@@ -25,12 +27,14 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-philterex
   - type: WGNeurowareStick
     profile: Philterex
 
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickLibidinozenithine
+  id: WPNeurowareStickLibidinozenithine
   components:
   - type: Sprite
     layers:
@@ -40,6 +44,8 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-libidino
   - type: WGNeurowareStick
     profile: Libidinozenithine
 
