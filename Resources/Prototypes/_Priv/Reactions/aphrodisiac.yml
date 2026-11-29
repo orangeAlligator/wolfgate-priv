@@ -1,0 +1,46 @@
+- type: reaction
+  id: Pomelustine
+  requiredMixerCategories:
+  - Stir
+  reactants:
+    JuicePomegranate:
+      amount: 5
+    Ethanol:
+      amount: 1
+  products:
+    Pomelustine: 5
+
+
+- type: reaction
+  id: Philterex
+  reactants:
+    Inaprovaline:
+      amount: 2
+    Saline:
+      amount: 1
+    Ephedrine:
+      amount: 1
+    Benzene:
+      amount: 1
+  products:
+    Philterex: 5
+
+
+- type: reaction
+  id: Libidinozenithine
+  minTemp: 360
+  reactants:
+    Pomelustine:
+      amount: 1
+    Philterex:
+      amount: 1
+    Impedrezene:
+      amount: 1
+    Silicon:
+      amount: 1
+  products:
+    Libidinozenithine: 2
+
+- type: wgReactionPurity
+  id: Libidinozenithine
+  optimalTemp: 369

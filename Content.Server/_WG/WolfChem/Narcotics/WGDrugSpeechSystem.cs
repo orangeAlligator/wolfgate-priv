@@ -102,6 +102,11 @@ public sealed class WGDrugSpeechSystem : EntitySystem
         if (empathogen >= WGDrugPhase.Heavy)
             args.Message = Gush(args.Message, empathogen == WGDrugPhase.Overdose);
 
+        // priv
+        var aphrodisiac = _intoxication.FamilyPhase(comp, WGDrugFamily.Aphrodisiac);
+        if (aphrodisiac >= WGDrugPhase.Heavy)
+            args.Message = Gush(args.Message, aphrodisiac == WGDrugPhase.Overdose);
+
         // The overdose tier scrambles every word through ScrambledAccent.
         if (_intoxication.FamilyPhase(comp, WGDrugFamily.Psychedelic) == WGDrugPhase.Heavy)
             args.Message = Muddle(args.Message);

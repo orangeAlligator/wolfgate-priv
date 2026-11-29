@@ -1,0 +1,46 @@
+- type: entity
+  parent: WGNeurowareStickProgramBase
+  id: WGNeurowareStickPomelustine
+  components:
+  - type: Sprite
+    layers:
+    - state: body
+      color: "#4b012c"
+    - state: plug
+    - state: label
+    - state: led
+      shader: unshaded
+  - type: WGNeurowareStick
+    profile: Pomelustine
+
+- type: entity
+  parent: WGNeurowareStickProgramBase
+  id: WGNeurowareStickPhilterex
+  components:
+  - type: Sprite
+    layers:
+    - state: body
+      color: "#ae0072"
+    - state: plug
+    - state: label
+    - state: led
+      shader: unshaded
+  - type: WGNeurowareStick
+    profile: Philterex
+
+- type: entity
+  parent: WGNeurowareStickProgramBase
+  id: WGNeurowareStickLibidinozenithine
+  components:
+  - type: Sprite
+    layers:
+    - state: body
+      color: "#c90084"
+    - state: plug
+    - state: label
+    - state: led
+      shader: unshaded
+  - type: WGNeurowareStick
+    profile: Libidinozenithine
+
+

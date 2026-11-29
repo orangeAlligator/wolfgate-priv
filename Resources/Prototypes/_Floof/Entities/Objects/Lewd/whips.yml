@@ -14,8 +14,9 @@
     #maxTargets: 1
     angle: 120
     animation: WeaponArcSlash
-    soundHit:
-      path: /Audio/_Floof/Lewd/whip.ogg
+  ## SOUND NOT ACTUALLY ADDED AND I'M LAZY SO I'M JUST COMMENTING IT OUT SO IT STOPS THROWING ERRORS
+  #  soundHit:
+  #    path: /Audio/_Floof/Lewd/whip.ogg
   - type: StaminaDamageOnHit
     damage: 20
   - type: StaminaDamageOnCollide

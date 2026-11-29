@@ -1,2 +1,2 @@
-Urine = Urine
-Piss = It's piss.
+reagent-name-urine = urine
+reagent-desc-urine = It's piss.
