@@ -1,6 +1,6 @@
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickPomelustine
+  id: PNeurowareStickPomelustine
   components:
   - type: Sprite
     layers:
@@ -15,7 +15,7 @@
 
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickPhilterex
+  id: PNeurowareStickPhilterex
   components:
   - type: Sprite
     layers:
@@ -30,7 +30,7 @@
 
 - type: entity
   parent: WGNeurowareStickProgramBase
-  id: WGNeurowareStickLibidinozenithine
+  id: WPNeurowareStickLibidinozenithine
   components:
   - type: Sprite
     layers:

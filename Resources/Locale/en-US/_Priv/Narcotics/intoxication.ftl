@@ -1,1 +1,1 @@
-wg-drug-family-aphrodisiac = aphrodisiac
+wg-drug-family-aphrodisiac = aphrodisiacs

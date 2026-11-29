@@ -19,4 +19,9 @@
         factor: 0.5
       - !type:ChemVomit
         probability: 0.025
-
+    Narcotic:
+      metabolismRate: 0.5
+      effects:
+      - !type:WGDose
+        profile: Urine
+        perUnit: 1

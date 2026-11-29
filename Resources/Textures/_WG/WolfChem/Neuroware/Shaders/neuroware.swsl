@@ -95,7 +95,7 @@ void fragment() {
     } else if (f == 5) {
         // Combat: a tunnel lens.
         d *= 1.0 + 0.35 * bend * r * r;
-    } else if (f == 6) {
+    } else if (f == 7) {
         // aphrodisiac - copies empathogen
         d.y += sin(d.x * 5.0 + t * 1.1) * 0.016 * bend;
         d.x += sin(d.y * 4.0 + t * 0.9) * 0.008 * bend;
@@ -198,9 +198,9 @@ void fragment() {
         col += vec3(0.4, 0.05, 0.05) * step(0.47, max(cell.x, cell.y)) * outer * 0.4 * h;
         highp float snow = wgHash(FRAGCOORD.xy + vec2(floor(t * 24.0) * 7.0));
         col = mix(col, vec3(snow * 0.5, 0.0, 0.0), outer * 0.5 * o);
-    } else if (f == 6) {
-        // aphrodisiac - copies empathogen
-        flash = vec3(1.0, 0.7, 0.9);
+    } else if (f == 7) {
+        // aphrodisiac - copies empathogen mostly
+        flash = vec3(1.0, 0.3, 0.9);
         highp vec2 q = p + vec2(sin(uv.y * 40.0 - t * 4.0) * 0.004 * o, 0.0);
         col = sampleScreen(q);
         highp vec3 glow = vec3(0.0);
@@ -212,8 +212,8 @@ void fragment() {
         col += glow * vec3(1.0, 0.75, 0.9) * i * (0.3 + 0.6 * h);
         col = mix(col, col * vec3(1.15, 0.92, 1.08) + vec3(0.04, 0.0, 0.03), i);
         highp float heat = zGrayscale(col);
-        highp vec3 thermal = mix(vec3(0.25, 0.0, 0.2), vec3(1.0, 0.45, 0.1), smoothstep(0.1, 0.6, heat));
-        thermal = mix(thermal, vec3(1.0, 0.95, 0.8), smoothstep(0.6, 0.95, heat));
+        highp vec3 thermal = mix(vec3(0.25, 0.0, 0.2), vec3(1.0, 0.1, 0.45), smoothstep(0.1, 0.6, heat));
+        thermal = mix(thermal, vec3(1.0, 0.4, 0.8), smoothstep(0.6, 0.95, heat));
         col = mix(col, thermal, 0.62 * o);
     }
 
