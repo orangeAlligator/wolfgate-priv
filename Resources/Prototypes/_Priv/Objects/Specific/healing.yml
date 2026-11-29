@@ -59,6 +59,8 @@
   id: PillCanisterHyposerizine
   suffix: Hyposerizine
   components:
+  - type: Label
+    currentLabel: p-reagent-name-hyposerizine
   - type: StorageFill
     contents:
     - id: PillHyposerizine

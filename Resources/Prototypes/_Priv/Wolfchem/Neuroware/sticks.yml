@@ -10,6 +10,8 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-pomelustine
   - type: WGNeurowareStick
     profile: Pomelustine
 
@@ -25,6 +27,8 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-philterex
   - type: WGNeurowareStick
     profile: Philterex
 
@@ -40,6 +44,8 @@
     - state: label
     - state: led
       shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-libidino
   - type: WGNeurowareStick
     profile: Libidinozenithine
 
