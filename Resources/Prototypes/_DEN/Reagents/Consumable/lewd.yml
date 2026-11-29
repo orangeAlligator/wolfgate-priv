@@ -1,0 +1,32 @@
+
+- type: reagent
+  id: Pomelustine
+  name: p-reagent-name-pomelustine
+  group: Narcotics
+  desc: p-reagent-desc-pomelustine
+  physicalDesc: reagent-physical-desc-sticky
+  flavor: fruity
+  color: "#4b012c"
+  pricePerUnit: 8
+  metabolisms:
+    Narcotic:
+      metabolismRate: 0.01
+      effects:
+      - !type:WGDose
+        profile: Pomelustine
+        perUnit: 1
+
+- type: entity
+  parent: WGVialNarcoticBase
+  id: PVialPomelustine
+  suffix: Pomelustine
+  components:
+  - type: Label
+    currentLabel: p-reagent-name-pomelustine
+  - type: SolutionContainerManager
+    solutions:
+      beaker:
+        maxVol: 10
+        reagents:
+        - ReagentId: Pomelustine
+          Quantity: 10

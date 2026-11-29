@@ -26,6 +26,7 @@ public sealed class WGDrugAudioSystem : EntitySystem
         [WGDrugFamily.Cannabinoid] = ("Dizzy", 0.96f),
         [WGDrugFamily.Empathogen] = ("Drugged", 1f),
         [WGDrugFamily.Stimulant] = (null, 1.06f),
+        [WGDrugFamily.Aphrodisiac] = ("Drugged", 1f)
     };
 
     /// <summary>Sounds this system has changed, to put back when the high ends.</summary>

@@ -1,0 +1,14 @@
+<Document>
+
+  # Lewd
+
+  These reagents all have NSFW-oriented theming or mechanics.
+
+  ## Aphrodisiacs
+  <GuideReagentGroupEmbed Group="Aphrodisiacs"/>
+
+  <!-- ## Other -->
+  <!-- uncomment when we get other lewd reagents -->
+  <GuideReagentGroupEmbed Group="Lewd"/>
+
+</Document>
