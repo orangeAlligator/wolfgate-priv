@@ -38,6 +38,39 @@
 
 - type: entity
   name: pill
+  suffix: Pomelustine
+  parent: Pill
+  id: PillPom
+  components:
+  - type: Pill
+    pillType: 4
+  - type: Sprite
+    state: pill5
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Pomelustine
+          Quantity: 15
+        - ReagentId: JuicePomegranate
+          Quantity: 3
+        - ReagentId: Sugar
+          Quantity: 1
+
+- type: entity
+  parent: PillCanister
+  id: PillCanisterPom
+  suffix: Pomelustine
+  description: "The label has a set of letters scribbled onto it, but doesn't actually name the contents."
+  components:
+  - type: StorageFill
+    contents:
+    - id: PillPom
+      amount: 10
+
+- type: entity
+  name: pill
   suffix: Hyposerizine
   parent: Pill
   id: PillHyposerizine

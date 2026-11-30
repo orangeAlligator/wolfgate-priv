@@ -223,18 +223,18 @@ void fragment() {
         col.rgb = mix(col.rgb, vec3(grain * 0.6), outer * (0.1 * h + 0.45 * o));
     } else if (f == 7) {
         // aphrodisiac - empath but magenta
-        flash = vec3(1.0, 0.4, 0.9);
+        flash = vec3(1.0, 0.5, 0.9);
         highp vec2 shimmer = vec2(sin(uv.y * 40.0 - t * 4.0), 0.0) * 0.005 * o;
         col = sampleScreen(uv + shimmer);
         highp vec3 glow = vec3(0.0);
         for (int s = 0; s < 8; s++) {
             highp float angle = float(s) * 0.785398;
-            glow += sampleScreen(uv + shimmer + vec2(cos(angle), sin(angle)) * (0.012 + 0.001 * 0.008)).rgb;
+            glow += sampleScreen(uv + shimmer + vec2(cos(angle), sin(angle)) * (0.012 + 0.004 * 0.008)).rgb;
         }
         glow = max(glow / 8.0 - (0.3 - 0.2 * o), 0.0) * 2.5;
         col.rgb += glow * mix(vec3(1.0, 0.8, 0.95), vec3(1.0, 0.3, 0.8), o) * i * (0.45 + 0.8 * h);
-        col.rgb = mix(col.rgb, col.rgb * vec3(1.15, 0.4, 1.1) + vec3(0.05, 0.0, 0.04), i);
-        col.rgb = mix(col.rgb, col.rgb * vec3(1.4, 0.2, 0.8) + vec3(0.12, 0.03, 0.08), o * 0.8);
+        col.rgb = mix(col.rgb, col.rgb * vec3(1.15, 0.6, 1.1) + vec3(0.05, 0.02, 0.04), i);
+        col.rgb = mix(col.rgb, col.rgb * vec3(1.4, 0.4, 0.8) + vec3(0.12, 0.04, 0.08), o * 0.8);
     }
 
     // The kick's flash, in the family's colour.

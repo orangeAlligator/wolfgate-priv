@@ -163,7 +163,7 @@
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
 
 - type: wgDrugProfile
-  id: Urine
+  id: BodilyFluid
   family: Aphrodisiac
   legal: true
   decay: 0.5
@@ -173,6 +173,12 @@
   tiers:
   - min: 10
     overlay: 0.05
+    effects:
+    - !type:PopupMessage
+      probability: 0.005
+      messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3 ]
+  - min: 20
+    overlay: 0.1
     effects:
     - !type:PopupMessage
       probability: 0.005
