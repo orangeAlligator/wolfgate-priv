@@ -16,6 +16,10 @@
   name: guide-entry-drinks
   text: "/ServerInfo/Guidebook/ReferenceTables/Drinks.xml"
   filterEnabled: True
+  children: # the split is priv-added
+  - Alcoholic
+  - Aphrodisiacs # mostly floof-ported
+  - FrozenTreats # DV's ice cream
 
 - type: guideEntry
   id: FoodRecipes

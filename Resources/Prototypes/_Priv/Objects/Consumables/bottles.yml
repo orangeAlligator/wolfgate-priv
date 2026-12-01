@@ -1,0 +1,17 @@
+- type: entity
+  parent: [DrinkBottleVisualsOpenable, DrinkBottleGlassBaseFull]
+  id: DrinkCumBottleFull
+  name: bottle'o'cum
+  description: Straight nard nectar. 100% Ethically Sourced Guaranteed! Boneless.
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        reagents:
+        - ReagentId: Cum
+          Quantity: 100
+  - type: Label
+    currentLabel: bottle'o'cum
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/bottleocum.rsi
+  - type: Sealable

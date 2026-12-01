@@ -1,0 +1,5 @@
+- type: reagent
+  abstract: true
+  parent: BaseDrink
+  id: BaseDrinkAphrodisiac
+  group: Aphrodisiacs

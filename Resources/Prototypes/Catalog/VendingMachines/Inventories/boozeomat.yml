@@ -48,9 +48,16 @@
     DrinkSakeBottleFull: 3
     DrinkBeerCan: 5
     DrinkWineCan: 5
+    # Begin DeltaV additions
+    DrinkAngobittersBottleFull: 3 # Angostura Bitters Bottle
+    DrinkCaramelBottleFull: 3 # Caramel for ice cream stuff
+    GlassChoppedNuts: 5 # Metaglass of chopped nuts; Here as a stop-gap until we make pistachios growable
+    # End DeltaV additions
   contrabandInventory:
     EthanolChemistryBottle: 3
     DrinkBottleOfNothingFull: 1
+    DrinkCumBottleFull: 1 # Priv
+    DrinkPremiumGinBottleFull: 1 # Priv
   emaggedInventory:
     DrinkPoisonWinebottleFull: 2
     DrinkPremiumAbsintheBottleFull: 1 # Frontier

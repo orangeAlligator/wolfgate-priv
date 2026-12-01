@@ -32,9 +32,8 @@
     WGMeridianClothingMaskMuzzleTapePointy: 5
     WGMeridianClothingMaskGasBdsmMask: 5
     # misc
-    XStream: 10
     bdsmflatpack: 3
-    # aphrodisiacs
+    # aphrodisiacs + consumables
     PomegranateSeeds: 10
     PVialPomelustine: 5
     PVialPhilterex: 5
@@ -43,4 +42,5 @@
     PNeurowareStickPhilterex: 5
     WPNeurowareStickLibidinozenithine: 5
     PillCanisterHyposerizine: 5
-
+    DrinkCumBottleFull: 5
+    XStream: 10
