@@ -147,3 +147,39 @@ wg-combat-track-studzianki-credits = Andrius Klimka & Andrey Kulik - Studzianki
 wg-combat-track-cante-de-los-muertos = Remade Champion
 wg-combat-track-cante-de-los-muertos-desc = It begged to stay dead. The song did not listen.
 wg-combat-track-cante-de-los-muertos-credits = Carlos Viola - Cante de los Muertos
+
+wg-combat-track-corncob = Corncob
+wg-combat-track-corncob-desc = And now, heres Corncob!
+wg-combat-track-corncob-credits = Kevin Macleod
+
+wg-combat-track-breathofthemoon = Breath of The Moon
+wg-combat-track-breathofthemoon-desc = UNDER THE SULFUR SUN
+wg-combat-track-breathofthemoon-credits = Miro Haverinen - Fear & Hunger: Termina
+
+wg-combat-track-wushudolls = Wushu Dolls
+wg-combat-track-wushudolls-desc = Don't be such a cyber, punk.
+wg-combat-track-wushudolls-credits = Marcin Przybyłowicz - Cyberpunk 2077
+
+wg-combat-stereotype = Stereotype
+wg-combat-stereotype-desc = What is this? Some kind of Pronoun Palace?
+wg-combat-stereotype-credits = RENREN - Pronoun Palace
+
+wg-combat-track-venusian = Venusian 1
+wg-combat-track-venusian-desc = The Lizard is the Wizard!!!
+wg-combat-track-venusian-credits = King Gizzard & The Lizard Wizard - Infest The Rat's Nest
+
+wg-combat-track-mechanicalrhythm = Mechanical Rhythm
+wg-combat-track-mechanicalrhythm-desc = Help!! that Xeno has a Blade!!
+wg-combat-track-mechanicalrhythm-credits = ACE+ - Xenoblade Chronicles 1
+
+wg-combat-track-psychicattack = Psychic Attack
+wg-combat-track-psychicattack-desc = Did you hear about that new Machine they installed, Girl?
+wg-combat-track-psychicattack-credits = Machine Girl - Psychic Attack
+
+wg-combat-track-everyoneissoalive = Everyone Is So Alive
+wg-combat-track-everyoneissoalive-desc = This is Something Awful        .Com
+wg-combat-track-everyoneissoalive-credits = The Goons - GoonStation 13
+
+wg-combat-track-monologuewiththemoon = Monologue With The Moon
+wg-combat-track-monologuewiththemoon-desc = GODS THAT DANCE IN THE NIGHT
+wg-combat-track-monologuewiththemoon-credits = Miro Haverinen - Fear & Hunger: Termina

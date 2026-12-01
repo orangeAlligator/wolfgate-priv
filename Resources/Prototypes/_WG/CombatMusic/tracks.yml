@@ -280,6 +280,7 @@
   path: /Audio/_WG/CombatMusic/fate_of_iberia_war.ogg
   order: 188
 
+# note to plumself move these to a different file in _priv you lazy bitch
 - type: wgCombatTrack
   id: WGCombatTrackStudzianki
   name: wg-combat-track-studzianki
@@ -295,3 +296,75 @@
   credits: wg-combat-track-cante-de-los-muertos-credits
   path: /Audio/_WG/CombatMusic/cante_de_los_muertos.ogg
   order: 190
+
+- type: wgCombatTrack
+  id: WGCombatBreathofTheMoon
+  name: wg-combat-track-breathofthemoon
+  description: wg-combat-track-breathofthemoon-desc
+  credits: wg-combat-track-breathofthemoon-credits
+  path: /Audio/_Priv/CombatMusic/BreathofTheMoon.ogg
+  order: 191
+
+- type: wgCombatTrack
+  id: WGCombatWushuDolls
+  name: wg-combat-track-wushudolls
+  description: wg-combat-track-wushudolls-desc
+  credits: wg-combat-track-wushudolls-credits
+  path: /Audio/_Priv/CombatMusic/WushuDolls.ogg
+  order: 192
+
+- type: wgCombatTrack
+  id: WGCombatCorncob
+  name: wg-combat-track-corncob
+  description: wg-combat-track-corncob-desc
+  credits: wg-combat-track-corncob-credits
+  path: /Audio/_Priv/CombatMusic/Corncob.ogg
+  order: 193
+
+- type: wgCombatTrack
+  id: WGCombatMonologueWithTheMoon
+  name: wg-combat-track-monologuewiththemoon
+  description: wg-combat-track-monologuewiththemoon-desc
+  credits: wg-combat-track-monologuewiththemoon-credits
+  path: /Audio/_Priv/CombatMusic/MonologueWithTheMoon.ogg
+  order: 194
+
+- type: wgCombatTrack
+  id: WGCombatEveryoneisSoAlive
+  name: wg-combat-track-everyoneissoalive
+  description: wg-combat-track-everyoneissoalive-desc
+  credits: wg-combat-track-everyoneissoalive-credits
+  path: /Audio/_Priv/CombatMusic/EveryoneisSoAlive.ogg
+  order: 195
+
+- type: wgCombatTrack
+  id: WGCombatPsychicAttack
+  name: wg-combat-track-psychicattack
+  description: wg-combat-track-psychicattack-desc
+  credits: wg-combat-track-psychicattack-credits
+  path: /Audio/_Priv/CombatMusic/PsychicAttack.ogg
+  order: 196
+
+- type: wgCombatTrack
+  id: WGCombatMechanicalRhythm
+  name: wg-combat-track-mechanicalrhythm
+  description: wg-combat-track-mechanicalrhythm-desc
+  credits: wg-combat-track-mechanicalrhythm-credits
+  path: /Audio/_Priv/CombatMusic/MechanicalRhythm.ogg
+  order: 197
+
+- type: wgCombatTrack
+  id: WGCombatVenusian
+  name: wg-combat-track-venusian
+  description: wg-combat-track-venusian-desc
+  credits: wg-combat-track-venusian-credits
+  path: /Audio/_Priv/CombatMusic/Venusian1.ogg
+  order: 198
+
+- type: wgCombatTrack
+  id: WGCombatStereotype
+  name: wg-combat-stereotype
+  description: wg-combat-stereotype-desc
+  credits: wg-combat-stereotype-credits
+  path: /Audio/_Priv/CombatMusic/Stereotype.ogg
+  order: 199
