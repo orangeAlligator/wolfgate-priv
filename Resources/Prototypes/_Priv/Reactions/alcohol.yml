@@ -1,0 +1,13 @@
+- type: reaction
+  id: PissaColada
+  reactants:
+    Urine:
+      amount: 3
+    JuiceLime:
+      amount: 1
+    Rum:
+      amount: 1
+    CreamOfCoconut:
+      amount: 1
+  products:
+    PissaColada: 6

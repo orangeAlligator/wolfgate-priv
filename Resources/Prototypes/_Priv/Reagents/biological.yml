@@ -16,8 +16,6 @@
       effects:
       - !type:SatiateThirst
         factor: 0.5
-      - !type:ChemVomit
-        probability: 0.025
     Narcotic:
       metabolismRate: 0.5
       effects:
@@ -44,4 +42,4 @@
       effects:
       - !type:WGDose
         profile: BodilyFluid
-        perUnit: 1
+        perUnit: 0.5

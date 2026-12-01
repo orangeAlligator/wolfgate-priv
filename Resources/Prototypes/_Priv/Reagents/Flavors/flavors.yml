@@ -2,3 +2,8 @@
   id: urine
   flavorType: Complex
   description: flavor-complex-urine
+
+- type: flavor
+  id: pissacolada
+  flavorType: Complex
+  description: flavor-complex-pissacolada

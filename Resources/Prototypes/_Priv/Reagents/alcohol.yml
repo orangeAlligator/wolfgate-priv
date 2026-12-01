@@ -1,0 +1,26 @@
+- type: reagent
+  id: PissaColada
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-pissacolada
+  desc: reagent-desc-pissacolada
+  flavor: pissacolada
+  color: "#e8dba4"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-tropical
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/pissacolada.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 6
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.15
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.3
