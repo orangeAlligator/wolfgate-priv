@@ -1,0 +1,21 @@
+- type: reagent
+  id: PissaColada
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-pissacolada
+  group: Biological
+  desc: reagent-desc-pissacolada
+  flavor: pissacolada
+  color: "#e8dba4"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-tropical
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.15
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.2

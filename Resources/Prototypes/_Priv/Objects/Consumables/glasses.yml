@@ -1,3 +1,4 @@
+## floof begin - i had to make the glass prototypes myself
 - type: entity
   parent: DrinkGlass
   id: Drink7DeadlySinsGlass
@@ -796,4 +797,21 @@
           Quantity: 30
   - type: Icon
     sprite: _Floof/Objects/Consumable/Drinks/yeolhandy.rsi
+    state: icon
+## floof end
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkPissaColadaGlass
+  suffix: PissaColada
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: PissaColada
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Objects/Consumable/Drinks/pissacolada.rsi
     state: icon

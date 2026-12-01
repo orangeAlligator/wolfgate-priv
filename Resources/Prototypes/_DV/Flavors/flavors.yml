@@ -106,10 +106,10 @@
   flavorType: Complex
   description: flavor-complex-greengrass
 
-- type: flavor
-  id: daiquiri
-  flavorType: Complex
-  description: flavor-complex-daiquiri
+#- type: flavor # upstream
+#  id: daiquiri
+#  flavorType: Complex
+#  description: flavor-complex-daiquiri
 
 - type: flavor
   id: arsonistsbrew
