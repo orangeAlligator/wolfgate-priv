@@ -99,20 +99,6 @@
     Cream: 15
 
 - type: reaction
-  id: CremeDeCacao
-  requiredMixerCategories:
-  - Stir
-  reactants:
-    HotCocoa:
-      amount: 1
-    Sugar:
-      amount: 1
-    Vodka:
-      amount: 2
-  products:
-    CremeDeCacao: 4
-
-- type: reaction
   id: DarkOasis
   requiredMixerCategories:
   - Shake

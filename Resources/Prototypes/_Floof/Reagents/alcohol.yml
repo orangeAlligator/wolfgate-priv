@@ -1,7 +1,7 @@
 - type: reagent
   id: 7DeadlySins
   name: reagent-name-7deadlysins
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-7deadlysins
   physicalDesc: reagent-physical-desc-sickly
   flavor: 7deadlysins
@@ -27,7 +27,7 @@
 - type: reagent
   id: ABLustine
   name: reagent-name-ablustine
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-ablustine
   physicalDesc: reagent-physical-desc-syrupy
   flavor: ablustine
@@ -50,7 +50,7 @@
 - type: reagent
   id: AppleberryFizz
   name: reagent-name-appleberryfizz
-  parent: BaseAlcohol
+  parent: BaseDrink
   desc: reagent-desc-appleberryfizz
   physicalDesc: reagent-physical-desc-fizzy
   flavor: appleberryfizz
@@ -70,7 +70,7 @@
 - type: reagent
   id: BandE
   name: reagent-name-bande
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-bande
   physicalDesc: reagent-physical-desc-enigmatic
   flavor: bande
@@ -96,7 +96,7 @@
 - type: reagent
   id: BlueBaller
   name: reagent-name-blueballer
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-blueballer
   physicalDesc: reagent-physical-desc-tropical
   flavor: blueballer
@@ -122,7 +122,7 @@
 - type: reagent
   id: CalicoSunrise
   name: reagent-name-calicosunrise
-  parent: BaseAlcohol
+  parent: BaseDrink
   desc: reagent-desc-calicosunrise
   physicalDesc: reagent-physical-desc-fizzy-smooth-citrussy
   flavor: calicosunrise
@@ -188,7 +188,7 @@
 - type: reagent
   id: DemonSeed
   name: reagent-name-demonseed
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-demonseed
   physicalDesc: reagent-physical-desc-gloopy
   flavor: demonseed
@@ -243,7 +243,7 @@
 - type: reagent
   id: DoubleCreamBlaster
   name: reagent-name-doublecreamblaster
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-doublecreamblaster
   physicalDesc: reagent-physical-desc-fizzy-and-creamy
   flavor: doublecreamblaster
@@ -315,7 +315,7 @@
 - type: reagent
   id: DragonsSeed
   name: reagent-name-dragonsseed
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-dragonsseed
   physicalDesc: reagent-physical-desc-shiny
   flavor: dragonsseed
@@ -387,7 +387,7 @@
 - type: reagent
   id: HeartbreakMountain
   name: reagent-name-heartbreakmountain
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-heartbreakmountain
   physicalDesc: reagent-physical-desc-fizzy-sharp-citrussy
   flavor: heartbreakmountain
@@ -436,7 +436,7 @@
 - type: reagent
   id: HornyStallion
   name: reagent-name-hornystallion
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-hornystallion
   physicalDesc: reagent-physical-desc-strong-smelling
   flavor: hornystallion
@@ -482,7 +482,7 @@
 - type: reagent
   id: KoboldKorkscrew
   name: reagent-name-koboldkorkscrew
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-koboldkorkscrew
   physicalDesc: reagent-physical-desc-fizzy-and-creamy
   flavor: koboldkorkscrew
@@ -505,7 +505,7 @@
 - type: reagent
   id: Lamplight
   name: reagent-name-lamplight
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-lamplight
   physicalDesc: reagent-physical-desc-vibrant
   flavor: lamplight
@@ -551,7 +551,7 @@
 - type: reagent
   id: LoversKiss
   name: reagent-name-loverskiss
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-loverskiss
   physicalDesc: reagent-physical-desc-smooth
   flavor: loverskiss
@@ -577,7 +577,7 @@
 - type: reagent
   id: MarsBar
   name: reagent-name-marsbar
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-marsbar
   physicalDesc: reagent-physical-desc-smooth
   flavor: marsbar
@@ -672,7 +672,7 @@
 - type: reagent
   id: OrgasmOnTheBeach
   name: reagent-name-orgasmonthebeach
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-orgasmonthebeach
   physicalDesc: reagent-physical-desc-tart
   flavor: orgasmonthebeach
@@ -741,7 +741,7 @@
 - type: reagent
   id: PomTwist
   name: reagent-name-pomtwist
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-pomtwist
   physicalDesc: reagent-physical-desc-tart
   flavor: pomtwist
@@ -787,7 +787,7 @@
 - type: reagent
   id: PrisonWine
   name: reagent-name-prisonwine
-  parent: BaseAlcohol
+  parent: BaseDrink
   desc: reagent-desc-prisonwine
   physicalDesc: reagent-physical-desc-sweet
   flavor: prisonwine
@@ -807,7 +807,7 @@
 - type: reagent
   id: QuadrupleCreamChalice
   name: reagent-name-quadruplecreamchalice
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-quadruplecreamchalice
   physicalDesc: reagent-physical-desc-creamy
   flavor: quadruplecreamchalice
@@ -830,7 +830,7 @@
 - type: reagent
   id: RandyStallion
   name: reagent-name-randystallion
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-randystallion
   physicalDesc: reagent-physical-desc-fizzy
   flavor: randystallion
@@ -902,7 +902,7 @@
 - type: reagent
   id: SemenBomb
   name: reagent-name-semenbomb
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-semenbomb
   physicalDesc: reagent-physical-desc-foamy
   flavor: semenbomb
@@ -928,7 +928,7 @@
 - type: reagent
   id: SemenHemorrhage
   name: reagent-name-semenhemorrhage
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-semenhemorrhage
   physicalDesc: reagent-physical-desc-heterogeneous
   flavor: semenhemorrhage
@@ -954,7 +954,7 @@
 - type: reagent
   id: SilverStallion
   name: reagent-name-silverstallion
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-silverstallion
   physicalDesc: reagent-physical-desc-aromatic
   flavor: silverstallion
@@ -1003,7 +1003,7 @@
 - type: reagent
   id: Snowball
   name: reagent-name-snowball
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-snowball
   physicalDesc: reagent-physical-desc-cold-crunchy-sticky
   flavor: snowball
@@ -1026,7 +1026,7 @@
 - type: reagent
   id: SpecialSundae
   name: reagent-name-specialsundae
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-specialsundae
   physicalDesc: reagent-physical-desc-creamy
   flavor: specialsundae
@@ -1121,7 +1121,7 @@
 - type: reagent
   id: WakeUpJuice
   name: reagent-name-wakeupjuice
-  parent: BaseAlcohol
+  parent: BaseDrink
   desc: reagent-desc-wakeupjuice
   physicalDesc: reagent-physical-desc-spicy
   flavor: wakeupjuice
@@ -1141,7 +1141,7 @@
 - type: reagent
   id: WatermelonGinJizz
   name: reagent-name-watermelonginjizz
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-watermelonginjizz
   physicalDesc: reagent-physical-desc-fizzy
   flavor: watermelonginjizz
@@ -1167,7 +1167,7 @@
 - type: reagent
   id: TheWaterslide
   name: reagent-name-thewaterslide
-  parent: BaseAlcohol
+  parent: BaseDrinkAphrodisiac
   desc: reagent-desc-thewaterslide
   physicalDesc: reagent-physical-desc-putrid
   flavor: thewaterslide

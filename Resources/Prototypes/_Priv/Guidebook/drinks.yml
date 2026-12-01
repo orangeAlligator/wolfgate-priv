@@ -1,0 +1,11 @@
+- type: guideEntry
+  id: Alcoholic
+  name: guide-entry-alcoholic-recipes
+  text: "/ServerInfo/Guidebook/_Priv/Service/Alcoholic.xml"
+  filterEnabled: True
+
+- type: guideEntry
+  id: Aphrodisiacs
+  name: guide-entry-aphrodisiacs-recipes
+  text: "/ServerInfo/Guidebook/_Priv/Service/Aphrodisiacs.xml"
+  filterEnabled: True

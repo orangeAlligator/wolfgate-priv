@@ -45,7 +45,7 @@
 
 - type: reagent
   id: BaseAlcohol
-  group: Drinks
+  group: Alcoholic # priv
   abstract: true
   slipData:
     requiredSlipSpeed: 3.5
