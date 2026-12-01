@@ -813,5 +813,5 @@
         - ReagentId: PissaColada
           Quantity: 30
   - type: Icon
-    sprite: _Priv/Objects/Consumable/Drinks/pissacolada.rsi
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/pissacolada.rsi
     state: icon
