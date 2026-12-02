@@ -51,3 +51,41 @@
       - !type:AdjustReagent
         reagent: Urine
         amount: 0.4
+
+- type: reagent
+  id: Peggnog
+  parent: BaseAlcohol
+  name: reagent-name-peggnog
+  desc: reagent-desc-peggnog
+  flavor: peggnog
+  color: "#CCA987"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-milky
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.03
+
+- type: reagent
+  id: HolidaySpirit
+  parent: BaseAlcohol
+  name: reagent-name-holidayspirit
+  desc: reagent-desc-holidayspirit
+  flavor: holidayspirit
+  color: "#AC8971"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-jolly
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.3

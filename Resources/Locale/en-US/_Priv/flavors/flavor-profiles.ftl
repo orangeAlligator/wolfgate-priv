@@ -6,3 +6,5 @@ flavor-complex-pissacolada = like fruity piss
 flavor-complex-bpeiesrs = yellow
 flavor-complex-diabeticpiss = sweet and salty
 flavor-complex-liquidgold = very, very expensive
+flavor-complex-peggnog = like slightly-curdled eggnog
+flavor-complex-holidayspirit = festive

@@ -23,3 +23,27 @@
      amount: 1
   products:
     Bpeiesrs: 3
+
+- type: reaction
+  id: Peggnog
+  reactants:
+    Eggnog:
+      amount: 1
+    Cola:
+      amount: 1
+  products:
+    Peggnog: 2
+
+- type: reaction
+  id: HolidaySpirit
+  reactants:
+    Peggnog:
+      amount: 2
+    Rum:
+      amount: 1
+    Whiskey:
+      amount: 1
+    Angobitters:
+      amount: 1
+  products:
+    HolidaySpirit: 5
