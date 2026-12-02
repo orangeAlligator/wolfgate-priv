@@ -1,8 +1,10 @@
+# biological
 - type: flavor
   id: urine
   flavorType: Complex
   description: flavor-complex-urine
 
+# alcoholic
 - type: flavor
   id: pissacolada
   flavorType: Complex
@@ -13,6 +15,17 @@
   flavorType: Complex
   description: flavor-complex-bpeiesrs
 
+- type: flavor
+  id: peggnog
+  flavorType: Complex
+  description: flavor-complex-peggnog
+
+- type: flavor
+  id: holidayspirit
+  flavorType: Complex
+  description: flavor-complex-holidayspirit
+
+# non-alcoholic
 - type: flavor
   id: diabeticpiss
   flavorType: Complex
