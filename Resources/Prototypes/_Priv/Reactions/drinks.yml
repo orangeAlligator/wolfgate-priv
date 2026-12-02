@@ -1,0 +1,19 @@
+- type: reaction
+  id: DiabeticPiss
+  reactants:
+    Urine:
+      amount: 1
+    Sugar:
+      amount: 1
+  products:
+    DiabeticPiss: 2
+
+- type: reaction
+  id: LiquidGold
+  reactants:
+    DiabeticPiss:
+      amount: 2
+    Gold:
+      amount: 1
+  products:
+    LiquidGold: 3

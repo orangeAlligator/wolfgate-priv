@@ -11,3 +11,15 @@
       amount: 1
   products:
     PissaColada: 6
+
+- type: reaction
+  id: Bpeiesrs
+  reactants:
+   Urine:
+     amount: 1
+   Beer:
+     amount: 1
+   JuiceLemon:
+     amount: 1
+  products:
+    Bpeiesrs: 3

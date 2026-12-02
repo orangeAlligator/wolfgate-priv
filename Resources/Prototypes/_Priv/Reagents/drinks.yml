@@ -1,0 +1,41 @@
+- type: reagent
+  id: DiabeticPiss
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-diabeticpiss
+  desc: reagent-desc-diabeticpiss
+  flavor: diabeticpiss
+  color: "#F7CE2F"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-sugary
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 0.5
+      - !type:AdjustReagent
+        reagent: Sugar
+        amount: 0.2
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.3
+
+- type: reagent
+  id: LiquidGold
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-liquidgold
+  desc: reagent-desc-liquidgold
+  flavor: liquidgold
+  color: "#FFB02E"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-metallic
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 0.5
+      - !type:AdjustReagent
+        reagent: Gold
+        amount: 0.2
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.3
