@@ -25,6 +25,21 @@
   flavorType: Complex
   description: flavor-complex-holidayspirit
 
+- type: flavor
+  id: goldroach
+  flavorType: Complex
+  description: flavor-complex-goldroach
+
+- type: flavor
+  id: methenol
+  flavorType: Complex
+  description: flavor-complex-methenol
+
+- type: flavor
+  id: goldenshower
+  flavorType: Complex
+  description: flavor-complex-goldenshower
+
 # non-alcoholic
 - type: flavor
   id: diabeticpiss

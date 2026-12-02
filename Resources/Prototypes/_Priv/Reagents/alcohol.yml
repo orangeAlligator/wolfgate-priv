@@ -89,3 +89,60 @@
       - !type:AdjustReagent
         reagent: Ethanol
         amount: 0.3
+
+- type: reagent
+  id: GoldRoach
+  parent: BaseAlcohol
+  name: reagent-name-goldroach
+  desc: reagent-desc-goldroach
+  flavor: goldroach
+  color: "#595429"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-metallic
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.15
+      - !type:AdjustReagent
+        reagent: THC
+        amount: 0.15
+
+- type: reagent
+  id: Methenol
+  parent: BaseAlcohol
+  name: reagent-name-methenol
+  desc: reagent-desc-methenol
+  flavor: methenol
+  color: "#D6C1CB"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-metallic
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 1
+
+- type: reagent
+  id: GoldenShower
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-goldenshower
+  desc: reagent-desc-goldenshower
+  flavor: goldenshower
+  color: "#FFF187"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-metallic
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.15
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.15
