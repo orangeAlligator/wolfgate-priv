@@ -4,9 +4,9 @@
   name: reagent-name-pissacolada
   desc: reagent-desc-pissacolada
   flavor: pissacolada
-  color: "#e8dba4"
+  color: "#FADC66"
   recognizable: true
-  physicalDesc: reagent-physical-desc-tropical
+  physicalDesc: reagent-physical-desc-exotic-smelling
   metamorphicSprite:
     sprite: _Priv/Entities/Objects/Consumable/Drinks/pissacolada.rsi
     state: icon_empty
@@ -24,3 +24,30 @@
       - !type:AdjustReagent
         reagent: Urine
         amount: 0.3
+
+- type: reagent
+  id: Bpeiesrs
+  parent: BaseDrinkAphrodisiac
+  name: reagent-name-bpeiesrs
+  desc: reagent-desc-bpeiesrs
+  flavor: bpeiesrs
+  color: "#FFFF00"
+  recognizable: true
+  physicalDesc: reagent-physical-desc-tart
+  #metamorphicSprite:
+  #  sprite: _Priv/Entities/Objects/Consumable/Drinks/bpeiesrs.rsi
+  #  state: icon_empty
+  #metamorphicMaxFillLevels: 3
+  #metamorphicFillBaseName: fill-
+  metamorphicChangeColor: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: 2
+      - !type:AdjustReagent
+        reagent: Ethanol
+        amount: 0.06
+      - !type:AdjustReagent
+        reagent: Urine
+        amount: 0.4

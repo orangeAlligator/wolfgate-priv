@@ -815,3 +815,19 @@
   - type: Icon
     sprite: _Priv/Entities/Objects/Consumable/Drinks/pissacolada.rsi
     state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkBpeiesrsGlass
+  suffix: Bpeiesrs
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: Bpeiesrs
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/bpeiesrs.rsi
+    state: icon

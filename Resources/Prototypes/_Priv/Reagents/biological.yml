@@ -11,13 +11,14 @@
     collection: FootstepBlood
     params:
       volume: 6
-  metabolisms:
+  metabolisms: # metabolism rates are added together, because of course they are.
     Drink:
+      metabolismRate: 0.1
       effects:
       - !type:SatiateThirst
         factor: 0.5
     Narcotic:
-      metabolismRate: 0.5
+      metabolismRate: 0.1
       effects:
       - !type:WGDose
         profile: BodilyFluid
@@ -38,7 +39,7 @@
       - !type:SatiateThirst
         factor: 0.3
     Narcotic:
-      metabolismRate: 0.5
+      metabolismRate: 0.2
       effects:
       - !type:WGDose
         profile: BodilyFluid
