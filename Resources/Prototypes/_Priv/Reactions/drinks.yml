@@ -1,5 +1,7 @@
 - type: reaction
   id: DiabeticPiss
+  requiredMixerCategories:
+  - Shake
   reactants:
     Urine:
       amount: 1

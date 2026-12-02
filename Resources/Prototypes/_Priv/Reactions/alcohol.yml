@@ -47,3 +47,35 @@
       amount: 1
   products:
     HolidaySpirit: 5
+
+- type: reaction
+  id: GoldRoach
+  reactants:
+    InsectBlood:
+      amount: 1
+    Gold:
+      amount: 1
+    THC:
+      amount: 1
+  products:
+    GoldRoach: 3
+
+- type: reaction
+  id: Methenol
+  reactants:
+    PoisonWine:
+      amount: 1
+    Ethanol:
+      amount: 1
+  products:
+    Methenol: 2
+
+- type: reaction
+  id: GoldenShower
+  reactants:
+    Gildlager:
+      amount: 1
+    Urine:
+      amount: 1
+  products:
+    GoldenShower: 2
