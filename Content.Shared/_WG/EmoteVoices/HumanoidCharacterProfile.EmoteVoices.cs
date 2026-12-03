@@ -14,6 +14,10 @@ public sealed partial class HumanoidCharacterProfile
     [DataField]
     public ProtoId<EmoteVoicePrototype>? LaughVoice { get; private set; }
 
+    /// <summary>cry chosen in the creator; null keeps the species' own.</summary>
+    [DataField]
+    public ProtoId<EmoteVoicePrototype>? CryVoice { get; private set; }
+
     /// <summary>A copy with the given scream; null keeps the species' own.</summary>
     public HumanoidCharacterProfile WithScreamVoice(ProtoId<EmoteVoicePrototype>? voice)
     {
@@ -26,10 +30,17 @@ public sealed partial class HumanoidCharacterProfile
         return new(this) { LaughVoice = voice };
     }
 
+    /// <summary>A copy with the given cry; null keeps the species' own.</summary>
+    public HumanoidCharacterProfile WithCryVoice(ProtoId<EmoteVoicePrototype>? voice)
+    {
+        return new(this) { CryVoice = voice };
+    }
+
     /// <summary>Drops a voice that no longer exists or belongs to another emote.</summary>
     private void EnsureValidEmoteVoices(IPrototypeManager prototypeManager)
     {
         ScreamVoice = EmoteVoiceRules.Sanitize(ScreamVoice, EmoteVoiceRules.Scream, prototypeManager);
         LaughVoice = EmoteVoiceRules.Sanitize(LaughVoice, EmoteVoiceRules.Laugh, prototypeManager);
+        CryVoice = EmoteVoiceRules.Sanitize(CryVoice, EmoteVoiceRules.Cry, prototypeManager);
     }
 }

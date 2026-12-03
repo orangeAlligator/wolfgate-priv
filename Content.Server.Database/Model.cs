@@ -727,6 +727,7 @@ namespace Content.Server.Database
         // WOLFGATE(EmoteVoices) START: scream and laugh chosen in the creator; empty keeps the species' own.
         [Column("scream_voice")] public string ScreamVoice { get; set; } = "";
         [Column("laugh_voice")] public string LaughVoice { get; set; } = "";
+        [Column("cry_voice")] public string CryVoice { get; set; } = "";
         // WOLFGATE END
 
         // Mono start

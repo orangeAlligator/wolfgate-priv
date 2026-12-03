@@ -259,7 +259,8 @@ namespace Content.Shared.Preferences
             // IEnumerable<PersistentProfileItem>? items = null) // Mono
             IEnumerable<PersistentProfileItem>? items = null, // Mono
             ProtoId<EmoteVoicePrototype>? screamVoice = null,
-            ProtoId<EmoteVoicePrototype>? laughVoice = null)
+            ProtoId<EmoteVoicePrototype>? laughVoice = null,
+            ProtoId<EmoteVoicePrototype>? cryVoice = null)
             // WOLFGATE END
         {
             Name = name;
@@ -286,6 +287,7 @@ namespace Content.Shared.Preferences
             // Mono end
             ScreamVoice = screamVoice; // WOLFGATE(EmoteVoices)
             LaughVoice = laughVoice; // WOLFGATE(EmoteVoices)
+            CryVoice = cryVoice; // WOLFGATE(EmoteVoices)
         }
 
         /// <summary>Copy constructor but with overridable references (to prevent useless copies)</summary>
@@ -301,7 +303,7 @@ namespace Content.Shared.Preferences
                 // WOLFGATE(EmoteVoices) START: copies keep the chosen voices
                 // other.Flags, other.Components, other.Items) // Mono
                 other.Flags, other.Components, other.Items, // Mono
-                other.ScreamVoice, other.LaughVoice)
+                other.ScreamVoice, other.LaughVoice, other.CryVoice)
                 // WOLFGATE END
         {
             HeadshotUrl = other.HeadshotUrl; // WOLFGATE(Headshot)
@@ -347,7 +349,8 @@ namespace Content.Shared.Preferences
                 // other.Items) // Mono
                 other.Items, // Mono
                 other.ScreamVoice,
-                other.LaughVoice)
+                other.LaughVoice,
+                other.CryVoice)
                 // WOLFGATE END
         {
             HeadshotUrl = other.HeadshotUrl; // WOLFGATE(Headshot)
@@ -715,7 +718,7 @@ namespace Content.Shared.Preferences
             if (ChatFont != other.ChatFont) return false; // WOLFGATE(ChatFont)
             if (TypingIndicator != other.TypingIndicator) return false; // WOLFGATE(TypingBubble)
             if (BloodColor != other.BloodColor) return false; // WOLFGATE(BloodColour)
-            if (ScreamVoice != other.ScreamVoice || LaughVoice != other.LaughVoice) return false; // WOLFGATE(EmoteVoices)
+            if (ScreamVoice != other.ScreamVoice || LaughVoice != other.LaughVoice || CryVoice != other.CryVoice) return false; // WOLFGATE(EmoteVoices)
             if (MessageSound != other.MessageSound) return false; // WOLFGATE(EmoteVoices)
             if (!Equals(SpeechVoice, other.SpeechVoice)) return false; // WOLFGATE(Voice)
             if (!CombatMusicEqual(other)) return false; // WOLFGATE(CombatMusic)
@@ -1107,6 +1110,7 @@ namespace Content.Shared.Preferences
             hashCode.Add(BloodColor); // WOLFGATE(BloodColour)
             hashCode.Add(ScreamVoice); // WOLFGATE(EmoteVoices)
             hashCode.Add(LaughVoice); // WOLFGATE(EmoteVoices)
+            hashCode.Add(CryVoice);
             hashCode.Add(MessageSound); // WOLFGATE(EmoteVoices)
             hashCode.Add(SpeechVoice); // WOLFGATE(Voice)
             foreach (var track in CombatMusic) hashCode.Add(track); // WOLFGATE(CombatMusic)

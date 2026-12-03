@@ -946,6 +946,11 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("company");
 
+                    b.Property<string>("CryVoice")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cry_voice");
+
                     b.Property<string>("CustomMarkings")
                         .IsRequired()
                         .HasColumnType("TEXT")

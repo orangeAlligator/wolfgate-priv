@@ -32,6 +32,7 @@ public sealed partial class HumanoidProfileEditor
         StopEmoteVoicePreview();
         _emoteVoicePicker.SetVoice(EmoteVoiceRules.Scream, Profile?.ScreamVoice);
         _emoteVoicePicker.SetVoice(EmoteVoiceRules.Laugh, Profile?.LaughVoice);
+        _emoteVoicePicker.SetVoice(EmoteVoiceRules.Cry, Profile?.CryVoice);
         _emoteVoicePicker.SetMessageSound(Profile?.MessageSound);
     }
 
@@ -70,6 +71,8 @@ public sealed partial class HumanoidProfileEditor
             Profile = Profile.WithScreamVoice(voice);
         else if (emote == EmoteVoiceRules.Laugh)
             Profile = Profile.WithLaughVoice(voice);
+        else if (emote == EmoteVoiceRules.Cry)
+            Profile = Profile.WithCryVoice(voice);
         else
             return;
 
@@ -85,6 +88,7 @@ public sealed partial class HumanoidProfileEditor
 
         var voice = emote == EmoteVoiceRules.Scream ? Profile.ScreamVoice
             : emote == EmoteVoiceRules.Laugh ? Profile.LaughVoice
+            : emote == EmoteVoiceRules.Cry ? Profile.CryVoice
             : null;
 
         StopEmoteVoicePreview();

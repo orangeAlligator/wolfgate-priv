@@ -23,6 +23,13 @@ namespace Content.Server.Database.Migrations.Sqlite
                 type: "TEXT",
                 nullable: false,
                 defaultValue: "");
+
+            migrationBuilder.AddColumn<string>(
+                name: "cry_voice",
+                table: "profile",
+                type: "TEXT",
+                nullable: false,
+                defaultValue: "");
         }
 
         /// <inheritdoc />
@@ -34,6 +41,10 @@ namespace Content.Server.Database.Migrations.Sqlite
 
             migrationBuilder.DropColumn(
                 name: "scream_voice",
+                table: "profile");
+
+            migrationBuilder.DropColumn(
+                name: "cry_voice",
                 table: "profile");
         }
     }

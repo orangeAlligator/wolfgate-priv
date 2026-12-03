@@ -348,7 +348,8 @@ namespace Content.Server.Database
                     // item.Sticky))); // Mono end
                     item.Sticky)), // Mono end
                 EmoteVoiceRules.FromStored(profile.ScreamVoice),
-                EmoteVoiceRules.FromStored(profile.LaughVoice))
+                EmoteVoiceRules.FromStored(profile.LaughVoice),
+                EmoteVoiceRules.FromStored(profile.CryVoice))
                 // WOLFGATE END
             {
                 HeadshotUrl = profile.HeadshotUrl ?? string.Empty, // WOLFGATE(Headshot)
@@ -417,6 +418,7 @@ namespace Content.Server.Database
             profile.TypingIndicator = WGTypingBubbleRules.ToStored(humanoid.TypingIndicator); // WOLFGATE(TypingBubble)
             profile.ScreamVoice = EmoteVoiceRules.ToStored(humanoid.ScreamVoice); // WOLFGATE(EmoteVoices)
             profile.LaughVoice = EmoteVoiceRules.ToStored(humanoid.LaughVoice); // WOLFGATE(EmoteVoices)
+            profile.CryVoice = EmoteVoiceRules.ToStored(humanoid.CryVoice); // WOLFGATE(EmoteVoices)
             profile.MessageSound = MessageSoundRules.ToStored(humanoid.MessageSound); // WOLFGATE(EmoteVoices)
             profile.SpeechVoice = SpeechVoiceJson.ToStored(humanoid.SpeechVoice); // WOLFGATE(Voice)
 

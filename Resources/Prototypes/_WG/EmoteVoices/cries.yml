@@ -1,0 +1,287 @@
+# Cries a character can pick in the creator. The first group is every Cry a Wolfgate species already uses,
+# the second is Nova Sector's selector. A voice without params plays with a variation of 0.125.
+
+- type: emoteVoice
+  id: WGCryNone
+  emote: Cry
+  name: emote-voice-name-silent
+
+# Wolfgate species
+
+- type: emoteVoice
+  id: WGCryHuman
+  emote: Cry
+  name: emote-voice-name-human
+  sound:
+    collection: MaleCry
+  sexSounds:
+    Female:
+      collection: FemaleCry
+
+- type: emoteVoice
+  id: WGCryHumanMasculine
+  emote: Cry
+  name: emote-voice-name-human-masculine
+  sound:
+    collection: MaleCry
+
+- type: emoteVoice
+  id: WGCryHumanFeminine
+  emote: Cry
+  name: emote-voice-name-human-feminine
+  sound:
+    collection: FemaleCry
+
+- type: emoteVoice
+  id: WGCryDwarf
+  emote: Cry
+  name: emote-voice-name-dwarf
+  sound:
+    collection: MaleCry
+  sexSounds:
+    Female:
+      collection: FemaleCry
+  params:
+    variation: 0.125
+    pitch: 0.75
+
+- type: emoteVoice
+  id: WGCryThaven
+  emote: Cry
+  name: emote-voice-name-thaven
+  sound:
+    collection: MaleCry
+  sexSounds:
+    Female:
+      collection: FemaleCry
+  params:
+    variation: 0.05
+    pitch: 1.25
+
+- type: emoteVoice
+  id: WGCryArachnid
+  emote: Cry
+  name: emote-voice-name-arachnid
+  sound:
+    path: /Audio/Voice/Arachnid/arachnid_Cry.ogg
+
+- type: emoteVoice
+  id: WGCryAvali
+  emote: Cry
+  name: emote-voice-name-avali
+  sound:
+    path: /Audio/_Starlight/Voice/Avali/avali_Cry.ogg
+
+- type: emoteVoice
+  id: WGCryDiona
+  emote: Cry
+  name: emote-voice-name-diona
+  sound:
+    collection: DionaCry
+
+- type: emoteVoice
+  id: WGCryGoblin
+  emote: Cry
+  name: emote-voice-name-goblin
+  sound:
+    collection: GoblinCackle
+
+- type: emoteVoice
+  id: WGCryHarpy
+  emote: Cry
+  name: emote-voice-name-harpy
+  sound:
+    collection: HarpyCry
+
+- type: emoteVoice
+  id: WGCryHydrakin
+  emote: Cry
+  name: emote-voice-name-hydrakin
+  sound:
+    collection: HydrakinCry
+  params:
+    variation: 0.125
+    volume: -8
+
+- type: emoteVoice
+  id: WGCryIpc
+  emote: Cry
+  name: emote-voice-name-ipc
+  sound:
+    path: /Audio/_EinsteinEngines/Voice/IPC/robot-Cry_3.ogg
+  params:
+    variation: 0
+
+- type: emoteVoice
+  id: WGCryMoth
+  emote: Cry
+  name: emote-voice-name-moth
+  sound:
+    path: /Audio/Voice/Moth/moth_Cry.ogg
+
+- type: emoteVoice
+  id: WGCryReptilian
+  emote: Cry
+  name: emote-voice-name-reptilian
+  sound:
+    path: /Audio/Animals/lizard_happy.ogg
+
+- type: emoteVoice
+  id: WGCryResomi
+  emote: Cry
+  name: emote-voice-name-resomi
+  sound:
+    collection: ResomiCry
+
+- type: emoteVoice
+  id: WGCryShadekin
+  emote: Cry
+  name: emote-voice-name-shadekin
+  sound:
+    collection: ShadowkinMaleCries
+  sexSounds:
+    Female:
+      collection: ShadowkinFemaleCries
+
+- type: emoteVoice
+  id: WGCryShadekinMasculine
+  emote: Cry
+  name: emote-voice-name-shadekin-masculine
+  sound:
+    collection: ShadowkinMaleCries
+
+- type: emoteVoice
+  id: WGCryShadekinFeminine
+  emote: Cry
+  name: emote-voice-name-shadekin-feminine
+  sound:
+    collection: ShadowkinFemaleCries
+
+- type: emoteVoice
+  id: WGCrySyndicateCyborg
+  emote: Cry
+  name: emote-voice-name-syndicate-cyborg
+  sound:
+    path: /Audio/Voice/Silicon/syndieborg_Cry.ogg
+  params:
+    variation: 0.05
+
+- type: emoteVoice
+  id: WGCryVox
+  emote: Cry
+  name: emote-voice-name-vox
+  sound:
+    path: /Audio/Voice/Vox/vox_Cry.ogg
+
+- type: emoteVoice
+  id: WGCryProtoHumie
+  emote: Cry
+  name: emote-voice-name-proto-humie
+  sound:
+    collection: ProtoHumanMCry
+  sexSounds:
+    Female:
+      collection: ProtoHumanFCry
+
+- type: emoteVoice
+  id: WGCryProtoHumieMasculine
+  emote: Cry
+  name: emote-voice-name-proto-humie-masculine
+  sound:
+    collection: ProtoHumanMCry
+
+- type: emoteVoice
+  id: WGCryProtoHumieFeminine
+  emote: Cry
+  name: emote-voice-name-proto-humie-feminine
+  sound:
+    collection: ProtoHumanFCry
+
+- type: emoteVoice
+  id: WGCryProtoArachnid
+  emote: Cry
+  name: emote-voice-name-proto-arachnid
+  sound:
+    collection: ProtoArachnidCry
+
+- type: emoteVoice
+  id: WGCryProtoAvali
+  emote: Cry
+  name: emote-voice-name-proto-avali
+  sound:
+    collection: ProtoAvaliCry
+
+- type: emoteVoice
+  id: WGCryProtoMoth
+  emote: Cry
+  name: emote-voice-name-proto-moth
+  sound:
+    collection: ProtoMothCry
+
+- type: emoteVoice
+  id: WGCryProtoReptile
+  emote: Cry
+  name: emote-voice-name-proto-reptile
+  sound:
+    collection: ProtoReptilianCry
+
+- type: emoteVoice
+  id: WGCryProtoResomi
+  emote: Cry
+  name: emote-voice-name-proto-resomi
+  sound:
+    collection: ProtoResomiCry
+
+- type: emoteVoice
+  id: WGCryProtoVox
+  emote: Cry
+  name: emote-voice-name-proto-vox
+  sound:
+    collection: ProtoVoxCry
+
+# Nova Sector
+
+- type: emoteVoice
+  id: WGCryHumanAlt
+  emote: Cry
+  name: emote-voice-name-human-alt
+  sound:
+    collection: MaleCry
+  sexSounds:
+    Female:
+      collection: WGCriesHumanFemaleAlt
+
+- type: emoteVoice
+  id: WGCryHumanAltFeminine
+  emote: Cry
+  name: emote-voice-name-human-alt-feminine
+  sound:
+    collection: WGCriesHumanFemaleAlt
+
+- type: emoteVoice
+  id: WGCryFelinid
+  emote: Cry
+  name: emote-voice-name-felinid
+  sound:
+    collection: WGCriesFelinid
+
+- type: emoteVoice
+  id: WGCrySkrell
+  emote: Cry
+  name: emote-voice-name-skrell
+  sound:
+    collection: WGCriesSkrell
+
+- type: emoteVoice
+  id: WGCrySlugcat
+  emote: Cry
+  name: emote-voice-name-slugcat
+  sound:
+    path: /Audio/_WG/EmoteVoices/Cry/scugCry_1.ogg
+
+- type: emoteVoice
+  id: WGCryClown
+  emote: Cry
+  name: emote-voice-name-clown
+  sound:
+    collection: WGCriesClown

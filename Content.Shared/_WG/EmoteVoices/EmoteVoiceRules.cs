@@ -16,6 +16,8 @@ public static class EmoteVoiceRules
     public static readonly ProtoId<EmotePrototype> Scream = "Scream";
     /// <summary>The laugh emote.</summary>
     public static readonly ProtoId<EmotePrototype> Laugh = "Laugh";
+    /// <summary> cry time </summary>
+    public static readonly ProtoId<EmotePrototype> Cry = "Cry";
 
     /// <summary>The voice if it exists and belongs to the emote, otherwise null (the species' own).</summary>
     public static ProtoId<EmoteVoicePrototype>? Sanitize(ProtoId<EmoteVoicePrototype>? voice,
@@ -51,6 +53,9 @@ public static class EmoteVoiceRules
 
         if (profile.LaughVoice is { } laugh)
             yield return laugh;
+
+        if (profile.CryVoice is { } cry)
+            yield return cry;
     }
 
     /// <summary>Every voice for an emote, sorted by name.</summary>

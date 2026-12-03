@@ -1000,6 +1000,11 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("text")
                         .HasColumnName("company");
 
+                    b.Property<string>("CryVoice")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("cry_voice");
+
                     b.Property<string>("CustomMarkings")
                         .IsRequired()
                         .HasColumnType("text")

@@ -50,6 +50,7 @@ public sealed partial class EmoteVoicePicker : PanelContainer
         AddMessageRow(box);
         AddRow(box, EmoteVoiceRules.Scream, "emote-voice-scream");
         AddRow(box, EmoteVoiceRules.Laugh, "emote-voice-laugh");
+        AddRow(box, EmoteVoiceRules.Cry, "emote-voice-cry");
     }
 
     private void AddMessageRow(BoxContainer box)
