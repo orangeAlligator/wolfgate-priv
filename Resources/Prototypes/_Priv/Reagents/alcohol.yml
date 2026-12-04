@@ -145,7 +145,24 @@
       effects:
       - !type:AdjustReagent
         reagent: Ethanol
-        amount: 1
+        amount: 0.5
+      - !type:GenericStatusEffect
+        key: SeeingRainbows
+        component: SeeingRainbows
+        type: Add
+        time: 10
+        refresh: true # WOLFGATE(WolfChem): held while it is in the blood instead of piling up each tick
+      - !type:PopupMessage
+        type: Local
+        messages:
+        - norepinephricacid-effect-vision-fade
+        - norepinephricacid-effect-vision-fail
+      - !type:GenericStatusEffect
+        key: TemporaryBlindness
+        component: TemporaryBlindness
+        conditions:
+        - !type:ReagentThreshold
+          min: 1
 
 - type: reagent
   id: GoldenShower
