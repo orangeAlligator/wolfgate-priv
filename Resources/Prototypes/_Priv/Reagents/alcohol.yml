@@ -34,11 +34,11 @@
   color: "#FFFF00"
   recognizable: true
   physicalDesc: reagent-physical-desc-tart
-  #metamorphicSprite:
-  #  sprite: _Priv/Entities/Objects/Consumable/Drinks/bpeiesrs.rsi
-  #  state: icon_empty
-  #metamorphicMaxFillLevels: 3
-  #metamorphicFillBaseName: fill-
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/bpeiesrs.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
   metamorphicChangeColor: true
   metabolisms:
     Drink:

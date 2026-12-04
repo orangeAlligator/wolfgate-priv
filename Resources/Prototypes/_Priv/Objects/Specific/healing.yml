@@ -98,3 +98,22 @@
     contents:
     - id: PillHyposerizine
       amount: 10
+
+- type: entity
+  name: pill
+  suffix: RHINO
+  parent: Pill
+  id: PillRhino
+  description: "RHINO pills: They keep you going!"
+  components:
+  - type: Pill
+    pillType: 2
+  - type: Sprite
+    state: pill3
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 30
+        reagents:
+        - ReagentId: Libidinozenithine
+          Quantity: 30

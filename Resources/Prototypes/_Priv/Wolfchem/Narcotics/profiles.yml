@@ -1,5 +1,5 @@
 - type: wgDrugProfile
-  id: Pomelustine
+  id: Pomelustine # similar to a normal empathogen, overheats you and provides mild pain relief
   family: Aphrodisiac
   legal: true
   decay: 0.01
@@ -14,30 +14,36 @@
       tier: Weak
       strength: 10
       identifier: Pomelustine
-    - !type:AdjustTemperature
-      amount: 400
     - !type:PopupMessage
       probability: 0.05
       messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3 ]
   - min: 10
     overlay: 0.75
     effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 10
+      identifier: Pomelustine
     - !type:AdjustTemperature
-      amount: 1000
+      amount: 400
     - !type:PopupMessage
       probability: 0.06
       messages: [ p-drug-popup-aphrodisiac-4, p-drug-popup-aphrodisiac-5, p-drug-popup-aphrodisiac-6 ]
   - min: 18
     overlay: 1
     effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 10
+      identifier: Pomelustine
     - !type:AdjustTemperature
-      amount: 4000
+      amount: 1000
     - !type:PopupMessage
       probability: 0.06
       messages: [ p-drug-popup-aphrodisiac-7, p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-9 ]
   crash:
     after: 15
-    duration: 30
+    duration: 5
     perSecondAbove: 0.2
     overlay: 0.1
     stamina: 1
@@ -70,6 +76,9 @@
   - min: 10
     overlay: 0.75
     speed: 0.80
+    statusEffects:
+    - key: Drowsiness
+      component: Drowsiness
     effects:
     - !type:PopupMessage
       probability: 0.06
@@ -91,7 +100,7 @@
       messages: [ p-drug-popup-aphrodisiac-7, p-drug-popup-aphrodisiac-8, p-drug-popup-aphrodisiac-11, p-drug-popup-aphrodisiac-12, p-drug-popup-aphrodisiac-15 ]
   crash:
     after: 15
-    duration: 30
+    duration: 5
     perSecondAbove: 0.2
     overlay: 0.1
     stamina: 2
@@ -148,7 +157,7 @@
   crash:
     speed: 0.80
     after: 15
-    duration: 30
+    duration: 5
     perSecondAbove: 0.2
     overlay: 0.1
     stamina: 1
@@ -197,7 +206,7 @@
       messages: [ p-drug-popup-aphrodisiac-1, p-drug-popup-aphrodisiac-2, p-drug-popup-aphrodisiac-3 ]
   crash:
     after: 15
-    duration: 15
+    duration: 5
     perSecondAbove: 0.2
     overlay: 0.01
     effects:

@@ -34,13 +34,14 @@
     # misc
     bdsmflatpack: 3
     # aphrodisiacs + consumables
-    PomegranateSeeds: 10
-    PVialPomelustine: 5
-    PVialPhilterex: 5
-    PVialLibidinozenithine: 5
-    PNeurowareStickPomelustine: 5
-    PNeurowareStickPhilterex: 5
-    WPNeurowareStickLibidinozenithine: 5
-    PillCanisterHyposerizine: 5
-    DrinkCumBottleFull: 5
-    XStream: 10
+    PomegranateSeeds: 5
+    PillRhino: 3
+    PVialPomelustine: 3
+    PVialPhilterex: 3
+    PVialLibidinozenithine: 3
+    PNeurowareStickPomelustine: 3
+    PNeurowareStickPhilterex: 3
+    WPNeurowareStickLibidinozenithine: 3
+    PillCanisterHyposerizine: 2
+    DrinkCumBottleFull: 3
+    XStream: 3

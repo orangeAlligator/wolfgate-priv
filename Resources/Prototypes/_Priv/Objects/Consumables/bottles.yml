@@ -17,7 +17,7 @@
   - type: Sealable
 
 - type: entity
-  parent: [DrinkBottleVisualsOpenable, DrinkBottleGlassBaseFull]
+  parent: [DrinkBottleVisualsAll, DrinkBottleGlassBaseFull]
   id: DrinkPremiumVermouthBottleFull
   name: NT Cahors vermouth
   description: The NT stands for Neo-Terra. Vermouth is just wine anyway.
@@ -33,3 +33,5 @@
   - type: Sprite
     sprite: Objects/Consumable/Drinks/ntcahors.rsi
   - type: Sealable
+  - type: SolutionContainerVisuals
+    maxFillLevels: 2
