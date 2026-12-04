@@ -831,3 +831,83 @@
   - type: Icon
     sprite: _Priv/Entities/Objects/Consumable/Drinks/bpeiesrs.rsi
     state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkPeggnogGlass
+  suffix: Peggnog
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: Peggnog
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/peggnog.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkHolidaySpiritGlass
+  suffix: HolidaySpirit
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: HolidaySpirit
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/holidayspirit.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkGoldRoachGlass
+  suffix: GoldRoach
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: GoldRoach
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/goldroach.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkMethenolGlass
+  suffix: Methenol
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: Methenol
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/methenol.rsi
+    state: icon
+
+- type: entity
+  parent: DrinkGlass
+  id: DrinkGoldenShowerGlass
+  suffix: GoldenShower
+  components:
+  - type: SolutionContainerManager
+    solutions:
+      drink:
+        maxVol: 30
+        reagents:
+        - ReagentId: GoldenShower
+          Quantity: 30
+  - type: Icon
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/goldenshower.rsi
+    state: icon
