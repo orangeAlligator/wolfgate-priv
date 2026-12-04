@@ -61,7 +61,12 @@
   color: "#CCA987"
   recognizable: true
   physicalDesc: reagent-physical-desc-milky
-  metamorphicChangeColor: true
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/peggnog.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
   metabolisms:
     Drink:
       effects:
@@ -80,7 +85,12 @@
   color: "#AC8971"
   recognizable: true
   physicalDesc: reagent-physical-desc-jolly
-  metamorphicChangeColor: true
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/holidayspirit.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 5
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
   metabolisms:
     Drink:
       effects:
@@ -99,7 +109,12 @@
   color: "#595429"
   recognizable: true
   physicalDesc: reagent-physical-desc-metallic
-  metamorphicChangeColor: true
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/goldroach.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
   metabolisms:
     Drink:
       effects:
@@ -119,7 +134,12 @@
   color: "#D6C1CB"
   recognizable: true
   physicalDesc: reagent-physical-desc-metallic
-  metamorphicChangeColor: true
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/methenol.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 6
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
   metabolisms:
     Drink:
       effects:
@@ -136,7 +156,12 @@
   color: "#FFF187"
   recognizable: true
   physicalDesc: reagent-physical-desc-metallic
-  metamorphicChangeColor: true
+  metamorphicSprite:
+    sprite: _Priv/Entities/Objects/Consumable/Drinks/goldenshower.rsi
+    state: icon_empty
+  metamorphicMaxFillLevels: 3
+  metamorphicFillBaseName: fill-
+  metamorphicChangeColor: false
   metabolisms:
     Drink:
       effects:
