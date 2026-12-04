@@ -700,7 +700,7 @@
         - ReagentId: SyndicatesOverseer
           Quantity: 30
   - type: Icon
-    sprite: _Floof/Objects/Consumable/Drinks/syndicateoverseer.rsi
+    sprite: _Floof/Objects/Consumable/Drinks/syndicatesoverseer.rsi
     state: icon
 
 - type: entity
