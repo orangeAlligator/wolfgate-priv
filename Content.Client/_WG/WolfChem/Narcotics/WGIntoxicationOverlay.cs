@@ -48,6 +48,7 @@ public sealed class WGIntoxicationOverlay : Overlay
         [WGDrugFamily.Empathogen] = (0.55f, 0.8f),
         [WGDrugFamily.Stimulant] = (0f, 0.65f),
         [WGDrugFamily.Aphrodisiac] = (0.55f, 0.8f),
+        [WGDrugFamily.Alcohol] = (0.8f, 0.95f)
     };
 
     /// <summary>How far old trail frames drift outwards each frame.</summary>

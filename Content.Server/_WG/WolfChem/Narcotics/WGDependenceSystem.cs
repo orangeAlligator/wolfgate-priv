@@ -78,6 +78,7 @@ public sealed class WGDependenceSystem : EntitySystem
         SubscribeLocalEvent<WGDependentEmpathogenComponent, ComponentStartup>((uid, comp, _) => ApplyTrait(uid, comp));
         SubscribeLocalEvent<WGDependentCannabinoidComponent, ComponentStartup>((uid, comp, _) => ApplyTrait(uid, comp));
         SubscribeLocalEvent<WGDependentAphrodisiacComponent, ComponentStartup>((uid, comp, _) => ApplyTrait(uid, comp));
+        SubscribeLocalEvent<WGDependentAlcoholComponent, ComponentStartup>((uid, comp, _) => ApplyTrait(uid, comp));
     }
 
     public override void Update(float frameTime)

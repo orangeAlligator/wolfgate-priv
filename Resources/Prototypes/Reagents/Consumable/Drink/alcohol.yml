@@ -207,6 +207,9 @@
       - !type:Drunk
         boozePower: 2
         perUnitInBlood: 10 # WOLFGATE(WolfChem): drunkenness follows the ethanol left in the blood
+      - !type:WGDose # priv
+        profile: Alcohol
+        perUnit: 1
 
 - type: reagent
   id: Gin

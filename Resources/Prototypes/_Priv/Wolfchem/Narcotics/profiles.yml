@@ -213,3 +213,64 @@
     - !type:PopupMessage
       probability: 0.006
       messages: [ p-drug-popup-aphrodisiac-crash-3 ]
+
+- type: wgDrugProfile
+  id: Alcohol
+  family: Alcohol
+  legal: true
+  decay: 0.01
+  rushGain: 1
+  overdoseHalfLife: 120
+  dependenceGain: 0.03
+  tiers:
+  - min: 1 # juuust one drink!
+    overlay: 0.45
+    effects:
+    - !type:PopupMessage
+      probability: 0.005
+      messages: [ p-drug-popup-alcohol-1 ]
+  - min: 7
+    overlay: 0.75
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 10
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-euphoria-1, wg-drug-popup-calm-2 ]
+  - min: 12
+    overlay: 1
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 25
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-calm-3, p-drug-popup-aphrodisiac-crash-1, p-drug-popup-alcohol-2 ]
+  - min: 15
+    overlay: 1
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 50
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-calm-3, p-drug-popup-alcohol-2, p-drug-popup-alcohol-3 ]
+  crash:
+    after: 15
+    duration: 5
+    perSecondAbove: 0.2
+    overlay: 0.1
+    stamina: 1
+    effects:
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-alcohol-2 ]
+  neuroware:
+    amount: 10
+    program: p-neuroware-alcohol
+    banner: p-neuroware-alcohol-banner
+    faults: [ p-neuroware-alcohol-fault-1, p-neuroware-alcohol-fault-2 ]

@@ -57,6 +57,8 @@ public sealed class WGDrugSpeechSystem : EntitySystem
         [(WGDrugFamily.Empathogen, WGDrugPhase.Overdose)] = new(Pitch: 1.05f, Intonation: 2f, Tremolo: 0.3f),
         [(WGDrugFamily.Aphrodisiac, WGDrugPhase.Heavy)] = new(Pitch: 1.03f, Intonation: 1.6f),
         [(WGDrugFamily.Aphrodisiac, WGDrugPhase.Overdose)] = new(Pitch: 1.05f, Intonation: 2f, Tremolo: 0.3f),
+        [(WGDrugFamily.Alcohol, WGDrugPhase.Heavy)] = new(Pitch: 0.95f, Intonation: 1.6f),
+        [(WGDrugFamily.Alcohol, WGDrugPhase.Overdose)] = new(Pitch: 0.85f, Intonation: 2f, Tremolo: 0.1f),
     };
 
     public override void Initialize()
