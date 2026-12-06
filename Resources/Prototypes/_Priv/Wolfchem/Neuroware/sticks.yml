@@ -49,4 +49,22 @@
   - type: WGNeurowareStick
     profile: Libidinozenithine
 
+- type: entity
+  parent: WGNeurowareStickProgramBase
+  id: PNeurowareStickAlcohol
+  components:
+  - type: Sprite
+    layers:
+    - state: body
+      color: "#EEAA66"
+    - state: plug
+    - state: label
+    - state: led
+      shader: unshaded
+  - type: Label
+    currentLabel: p-reagent-name-alcohol
+  - type: WGNeurowareStick
+    profile: Alcohol
+
+
 

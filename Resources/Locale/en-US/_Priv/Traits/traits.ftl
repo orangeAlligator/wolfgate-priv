@@ -1,2 +1,5 @@
-﻿trait-wg-dependent-aphrodisiac-name = Aphrodisiac Dependency
-trait-wg-dependent-aphrodisiac-desc = You start every shift craving a little something-something to get you in the mood. You start with one vial of Pomelustine.
+﻿trait-wg-dependent-aphrodisiac-name = Party Starter
+trait-wg-dependent-aphrodisiac-desc = You start with one vial of Pomelustine, and a condom.
+
+trait-wg-dependent-alcohol-name = Alcoholic
+trait-wg-dependent-alcohol-desc = You start every shift with a can of beer and an urge to drive. Better raid a Booze-o-mat before you get too antsy.
