@@ -1,5 +1,6 @@
+# pomelustine - similar to a normal empathogen, overheats you and provides mild pain relief
 - type: wgDrugProfile
-  id: Pomelustine # similar to a normal empathogen, overheats you and provides mild pain relief
+  id: Pomelustine
   family: Aphrodisiac
   legal: true
   decay: 0.01
@@ -57,7 +58,8 @@
     banner: p-neuroware-aphrodisiac-banner
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
 
-- type: wgDrugProfile # philterex makes you sleepy
+# philterex - makes you sleepy, eventually forces it
+- type: wgDrugProfile
   id: Philterex
   family: Aphrodisiac
   legal: false
@@ -114,7 +116,8 @@
     banner: p-neuroware-aphrodisiac-banner
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
 
-- type: wgDrugProfile # libidinozenithine strains the heart, more on OD
+# libidinozenithine - mild stimulant, strains your heart, gets worse on overdose. rhino pills!
+- type: wgDrugProfile
   id: Libidinozenithine
   family: Aphrodisiac
   legal: true
@@ -171,7 +174,8 @@
     banner: p-neuroware-aphrodisiac-banner
     faults: [ p-neuroware-aphrodisiac-fault-1, p-neuroware-aphrodisiac-fault-2 ]
 
-- type: wgDrugProfile # designed for piss/cum, to have extremely mild effects. you need more than 50u to trigger overdose visuals
+# bodily fluid - designed for piss/cum, to have extremely mild effects. you need more than 50u to trigger overdose visuals
+- type: wgDrugProfile
   id: BodilyFluid
   family: Aphrodisiac
   legal: true
@@ -213,3 +217,71 @@
     - !type:PopupMessage
       probability: 0.006
       messages: [ p-drug-popup-aphrodisiac-crash-3 ]
+
+# alcohol - just gives it a wolfchem overlay and dependence mechanics, a lot of ethanol's effects are still in its reagent
+- type: wgDrugProfile
+  id: Alcohol
+  family: Alcohol
+  legal: true
+  decay: 0.25
+  rushGain: 1
+  overdoseHalfLife: 60
+  dependenceGain: 0.005
+  tiers:
+  - min: 1 # juuust one drink!
+    overlay: 0.2
+    effects:
+    - !type:PopupMessage
+      probability: 0.005
+      messages: [ p-drug-popup-alcohol-1 ]
+  - min: 7
+    overlay: 0.5
+    speed: 0.95
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 10
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-euphoria-1, wg-drug-popup-calm-2 ]
+  - min: 12
+    overlay: 0.7
+    speed: 0.9
+    traits: [ IgnoreDamageSlowdown ]
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 25
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-calm-3, p-drug-popup-aphrodisiac-crash-1, p-drug-popup-alcohol-2 ]
+  - min: 15
+    overlay: 1
+    speed: 0.85
+    traits: [ IgnoreDamageSlowdown ]
+    effects:
+    - !type:WolfmedPainRelief
+      tier: Weak
+      strength: 50
+      identifier: Alcohol
+    - !type:PopupMessage
+      probability: 0.006
+      messages: [ wg-drug-popup-calm-3, p-drug-popup-alcohol-2, p-drug-popup-alcohol-3 ]
+  crash:
+    after: 30
+    duration: 60
+    perSecondAbove: 0.5
+    overlay: 0.2
+    speed: 0.9
+    stamina: 1
+    effects:
+    - !type:PopupMessage
+      probability: 0.06
+      messages: [ p-drug-popup-alcohol-2 ]
+  neuroware:
+    amount: 10
+    program: p-neuroware-alcohol
+    banner: p-neuroware-alcohol-banner
+    faults: [ p-neuroware-alcohol-fault-1, p-neuroware-alcohol-fault-2 ]

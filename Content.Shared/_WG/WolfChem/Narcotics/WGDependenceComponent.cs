@@ -96,3 +96,9 @@ public sealed partial class WGDependentAphrodisiacComponent : WGDependentTraitCo
 {
     public override WGDrugFamily Family => WGDrugFamily.Aphrodisiac;
 }
+
+[RegisterComponent] // priv
+public sealed partial class WGDependentAlcoholComponent : WGDependentTraitComponent
+{
+    public override WGDrugFamily Family => WGDrugFamily.Alcohol;
+}

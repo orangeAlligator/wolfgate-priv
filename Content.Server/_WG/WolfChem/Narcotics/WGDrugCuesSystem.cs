@@ -25,7 +25,7 @@ public sealed class WGDrugCuesSystem : EntitySystem
     private static readonly WGDrugFamily[] Families =
     {
         WGDrugFamily.Stimulant, WGDrugFamily.Opioid, WGDrugFamily.Psychedelic, WGDrugFamily.Empathogen,
-        WGDrugFamily.Cannabinoid, WGDrugFamily.Combat, WGDrugFamily.Aphrodisiac
+        WGDrugFamily.Cannabinoid, WGDrugFamily.Combat, WGDrugFamily.Aphrodisiac, WGDrugFamily.Alcohol
     };
 
     public override void Initialize()

@@ -37,3 +37,8 @@ p-drug-popup-aphrodisiac-18 = Find someone. Anyone.
 p-drug-popup-aphrodisiac-crash-1 = You feel nauseous.
 p-drug-popup-aphrodisiac-crash-2 = You feel lightheaded.
 p-drug-popup-aphrodisiac-crash-3 = You feel your inhibitions normalize.
+
+
+p-drug-popup-alcohol-1 = Your nerves start to settle.
+p-drug-popup-alcohol-2 = You feel sick to your stomach.
+p-drug-popup-alcohol-3 = Your vision is swimming.
