@@ -1,7 +1,7 @@
 - type: emote
   id: Piss
   name: chat-emote-name-piss
-  chatMessages: []
+  chatMessages: ["chat-emote-msg-piss"]
   chatTriggers:
   - pisses
   - pisses.

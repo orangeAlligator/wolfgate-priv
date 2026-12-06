@@ -1,0 +1,21 @@
+- type: trait
+  id: WGDependentAlcohol
+  name: trait-wg-dependent-alcohol-name
+  description: trait-wg-dependent-alcohol-desc
+  category: Physical
+  cost: -1
+  components:
+  - type: WGDependentAlcohol
+    gear: DrinkBeerCan
+    hostGear: PNeurowareStickAlcohol
+
+- type: trait
+  id: WGDependentAphrodisiac
+  name: trait-wg-dependent-aphrodisiac-name
+  description: trait-wg-dependent-aphrodisiac-desc
+  category: Physical
+  cost: +1
+  traitGear: CondomPackTeal
+  components:
+  gear: WGVialPomelustine
+  hostGear: PNeurowareStickPomelustine

@@ -47,6 +47,8 @@
     - WGDependentEmpathogen
     - WGDependentCannabinoid
     - WGDependentNicotine
+    - WGDependentAlcohol # priv
+    - WGDependentAphrodisiac # priv
   - name: wg-trait-group-light-sensitivity
     traits:
     - MildLightSensitivity
@@ -126,8 +128,8 @@
     - Liar
     - WGCanineTraits
     - WGAvianTraits
-    - NoContractions
-    - StiltedSpeech
+    - NoContractions # priv
+    - StiltedSpeech # priv
 
 - type: wgTraitLayout
   id: LanguageTraits
