@@ -7,19 +7,25 @@
         "y": 32
     },
     "states": [
-        {
-            "name": "icon"
-        },
-        {
-            "name": "foam_icon"
-        },
-		{
-            "name": "inhand-left",
-            "directions": 4
-        },
-        {
-            "name": "inhand-right",
-            "directions": 4
-        }
+      {
+        "name": "icon"
+      },
+      {
+        "name": "storage"
+      },
+      {
+        "name": "foam_icon"
+      },
+      {
+        "name": "foam_storage"
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
     ]
 }

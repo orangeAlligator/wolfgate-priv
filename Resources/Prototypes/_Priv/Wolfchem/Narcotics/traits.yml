@@ -14,8 +14,9 @@
   name: trait-wg-dependent-aphrodisiac-name
   description: trait-wg-dependent-aphrodisiac-desc
   category: Physical
-  cost: +1
+  cost: -1
   traitGear: CondomPackTeal
   components:
-  gear: WGVialPomelustine
-  hostGear: PNeurowareStickPomelustine
+  - type: WGDependentAphrodisiac
+    gear: PVialPomelustine
+    hostGear: PNeurowareStickPomelustine
