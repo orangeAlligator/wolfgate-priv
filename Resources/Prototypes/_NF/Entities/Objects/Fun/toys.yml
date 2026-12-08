@@ -63,7 +63,7 @@
     state: plushie_cmo
 
 - type: entity
-  parent: PlushieCarp
+  parent: BasePlushie
   id: NFPlushieSharkMinnow
   name: sharkminnow plushie
   description: It's killed you! It's killed your friends! Now this source of PTSD is a Pretty Terrific Stuffed Doodad!
@@ -78,6 +78,36 @@
       - state: inhand-left
       right:
       - state: inhand-right
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Effects/bite.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Effects/bite.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Effects/bite.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Effects/bite.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Effects/bite.ogg
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Effects/bite.ogg
+  - type: MeleeWeapon
+    wideAnimationRotation: 90
+    soundHit:
+      path: /Audio/Effects/bite.ogg
+    angle: 0
+    animation: WeaponArcBite # Rrrr!
+  - type: Tag
+    tags:
+    - Payload
+    - ClothMade
+    - PlushieCarp
 
 - type: entity
   parent: BasePlushie
