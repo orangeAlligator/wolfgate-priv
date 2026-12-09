@@ -1,0 +1,252 @@
+#aria
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieAria
+  name: captain plushie
+  description: A novelty doll designed for hair brushing. The hat is stitched on, though.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/ariaplush.rsi
+      - state: inhand-right
+  - type: EmitSoundOnUse
+    sound: &PlushieHuman
+      path: /Audio/Voice/Human/femalescream_1.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Voice/Human/femalescream_2.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Voice/Human/femalescream_3.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Voice/Human/femalescream_4.ogg
+      params:
+        volume: -8
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/Voice/Human/femalescream_1.ogg
+      params:
+        volume: -8
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/Voice/Human/femalescream_4.ogg
+      params:
+        volume: -8
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/Voice/Human/femalescream_5.ogg
+      params:
+        volume: -8
+
+#florence
+- type: entity
+  parent: BasePlushie
+  id: PPlushieFlorence
+  name: cow plushie
+  description: It's a little squishy... there's a hole in the bottom.
+  components:
+  #sounds
+  - type: EmitSoundOnUse
+    sound: &PlushieScreamer
+      path: /Audio/_Priv/Voice/florenceplush1.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush3.ogg
+      params:
+        volume: 1
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush4.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush2.ogg
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/_Priv/Voice/florenceplush4.ogg
+  - type: EmitSoundOnTrigger
+    sound:
+      path: /Audio/_Priv/Voice/florenceplush3.ogg
+  #sprites
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/florenceplush.rsi
+      - state: inhand-right
+  #misc
+  - type: MeleeWeapon
+    attackRate: 10
+    soundHit:
+      path: /Audio/_Priv/Voice/florenceplush2.ogg
+      params:
+        volume: 1
+    damage:
+      types:
+        Structural: 150
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 20
+        reagents:
+        - ReagentId: Cum
+          Quantity: 10
+
+#florian
+- type: entity
+  parent: PlushieHuman
+  id: PPlushieFlorian
+  name: first mate plushie
+  description: Despite how soft its felted skin is, its hands are made of actual metal. Ouch.
+  suffix: UNFINISHED
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
+      - state: inhand-right
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Voice/Moth/moth_chitter.ogg
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Voice/Moth/moth_chitter.ogg
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 5
+    hidden: true
+
+#dog
+- type: entity
+  parent: PlushieVulp
+  id: PPlushieVulp
+  name: vulpkanin plushie
+  suffix: UNFINISHED
+  description: A vulpkanin plushie
+  components:
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Animals/dog_bark1.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Animals/dog_bark3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Animals/dog_bark2.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/_DV/Voice/Vulpkanin/dog_snarl1.ogg
+
+#iris
+- type: entity
+  parent: PlushieMoth
+  id: PPlushieIris
+  name: quartermaster plushie
+  description: Brass knuckles and hairflower included.
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+    quickEquip: false
+    slots:
+    - HEAD
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/irisplush.rsi
+      - state: inhand-right
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/_FarHorizons/Voice/Moth/moth_squeak.ogg
+    damage:
+      types:
+        Blunt: 5
+    hidden: true
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/_FarHorizons/Voice/Moth/moth_scream.ogg
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      path: /Audio/_FarHorizons/Voice/Moth/moth_scream.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/_FarHorizons/Voice/Moth/moth_cry.ogg
+
+#kirin
+- type: entity
+  parent: PlushieSnake
+  id: PPlushieKirin
+  name: worn snake plushie
+  description: A stuffed toy resembling a snake, curiously bandaged instead of stitched back together. One of its eyes is missing...
+  components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+    quickEquip: false
+    slots:
+    - NECK
+    inhandVisuals:
+      left:
+      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - state: inhand-left
+      right:
+      - sprite: _Priv/Entities/Objects/Fun/kirinplush.rsi
+      - state: inhand-right
+  - type: SolutionContainerManager
+    solutions:
+      food:
+        maxVol: 10
+        reagents:
+        - ReagentId: Amatoxin
+          Quantity: 10
