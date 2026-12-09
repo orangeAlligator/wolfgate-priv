@@ -245,7 +245,7 @@
   parent: BasePlushie
   id: PlushieRouny
   name: rouny plushie
-  description: Rouny.
+  description: Thats a rouny.
   components:
   - type: Sprite
     sprite: Objects/Fun/Plushies/rouny.rsi
@@ -834,7 +834,11 @@
     sprite: Objects/Fun/Plushies/snake.rsi
     state: icon
   - type: Item
-    heldPrefix: plushiesnake
+    inhandVisuals:
+      left:
+      - state: inhand-left
+      right:
+      - state: inhand-right
   - type: EmitSoundOnUse
     sound:
       path: /Audio/Items/Toys/rattle.ogg
