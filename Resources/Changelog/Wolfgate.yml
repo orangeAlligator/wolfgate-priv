@@ -11153,3 +11153,151 @@ Entries:
   id: 100702
   time: '2026-12-08T15:27:06.0000000+00:00'
   url: https://github.com/VanguardControl/Wolfgate/pull/1017
+- author: Happyowl93
+  changes:
+    - type: Add
+      message: >-
+        Field contract boards in every cargo hub and at Crocus reception list
+        planetside work on their own world, and recovered items can be handed in
+        at the hub or at an outpost's turn-in pad.
+    - type: Add
+      message: >-
+        Cavern contracts send crews into a world's caverns to clear nests or
+        recover a relic core or black box.
+    - type: Add
+      message: >-
+        Road sweep contracts have crews drive a world's roads and check in along
+        the way. Expect ambushes, and the odd roadside cache.
+    - type: Add
+      message: >-
+        Planetary warrants on the Warrants PDA app put bounties on camp leaders,
+        Reaver road patrols, each world's apex creature and Carcinoma's chimera
+        horror. They pay the players who fought the target and their crew.
+    - type: Add
+      message: >-
+        Reaver, ADS and squatter camps now have a leader who fights harder than
+        the rest.
+    - type: Tweak
+      message: >-
+        Expeditions offer more sites on the world your ship is on, sometimes pit
+        you against the local wildlife, and a cleared site brings follow-up work
+        or a lead on a warrant.
+    - type: Tweak
+      message: >-
+        Creature dens breed while you're nearby, and the Colonial Development
+        Office offers more varied work.
+    - type: Tweak
+      message: >-
+        The outpost chain's power and fabrication links have more time, and the
+        commission is handed in at the outpost.
+    - type: Tweak
+      message: >-
+        Your contract site now shows on planet signals, and contract waypoints
+        work across maps.
+    - type: Fix
+      message: >-
+        The roadside mechanic no longer suffocates when the shop's generator
+        runs.
+    - type: Fix
+      message: Gunships no longer keep attacking ships that have left their zone.
+    - type: Fix
+      message: Slimes no longer latch onto other slimes.
+    - type: Fix
+      message: Medical bounty patients no longer turn into fleshbeasts.
+  id: 100703
+  time: '2026-12-08T18:49:24.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1021
+- author: Happyowl93
+  changes:
+    - type: Add
+      message: >-
+        Construct contracts for remote planet sites can drop their kits by pod
+        next to the site.
+    - type: Add
+      message: >-
+        Surface recoveries come with an extraction beacon that lifts the finds
+        off-world for 85% of the pay.
+    - type: Add
+      message: >-
+        Repairing a world's comms mast pays the crew and reveals every open
+        warrant on that world on its radars.
+    - type: Add
+      message: Ecology supply contracts ask for wild produce from one world.
+    - type: Add
+      message: 'New contract chains: frontier recon and deep survey.'
+    - type: Tweak
+      message: Planetside contracts pay more on harder worlds, up to ×1.4 on Aerumna.
+    - type: Tweak
+      message: >-
+        Cavern relic core and cavern black box contracts have lower base pay,
+        offset by hazard pay.
+  id: 100704
+  time: '2026-12-09T01:18:10.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1024
+- author: Layla-Veridian
+  changes:
+    - type: Fix
+      message: >-
+        The chameleon projector's disguise is drawn again. Disguised players
+        were invisible and could not be right-clicked.
+  id: 100705
+  time: '2026-12-09T10:17:08.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1033
+- author: Layla-Veridian
+  changes:
+    - type: Fix
+      message: Harpies no longer slowly suffocate in air with a trace of smoke.
+  id: 100706
+  time: '2026-12-09T10:18:47.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1034
+- author: Happyowl93
+  changes:
+    - type: Add
+      message: >-
+        The first time a character joins a military or political faction (TSF,
+        PDV, Viper Group, USSP, ASF, MMC, Underground), it is locked to that
+        faction. It can still play Vagrant, Caelestinus and Medical. Admins can
+        reset the lock. USSP and MMC share the lock
+    - type: Tweak
+      message: >-
+        Player company perks (company radio, ID tag, rank kit, payroll and cuts)
+        now apply only when you spawn in a Vagrant job. Faction jobs pause them
+        without removing you from the company.
+  id: 100707
+  time: '2026-12-09T12:32:58.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1025
+- author: Happyowl93
+  changes:
+    - type: Tweak
+      message: >-
+        Stab heavy attacks no longer wind up faster than other modes, and drain
+        guards a little less.
+    - type: Tweak
+      message: >-
+        Oni lost their melee damage bonus. They have more stamina that recovers
+        slower in a fight, slightly less brute resistance and much better gun
+        aim.
+    - type: Tweak
+      message: You can guard and parry while lying down or getting up.
+    - type: Fix
+      message: Getting hit no longer stops you from getting up.
+    - type: Tweak
+      message: >-
+        Guarding with a shield raises it, and you can still move. A raised
+        shield stops shots from the front for stamina; a lowered one protects
+        nothing, except the heavy ballistic shield.
+    - type: Tweak
+      message: >-
+        Energy and mirror shields only reflect shots while raised, from the
+        front.
+    - type: Tweak
+      message: A shove into the front of your guard only tires you.
+    - type: Tweak
+      message: Blows the Zaslon hand shield stops also tire you, as a guard does.
+    - type: Tweak
+      message: >-
+        A personal energy field now takes shots before reflective gear and the
+        Zaslon hand shield.
+  id: 100708
+  time: '2026-12-09T16:21:57.0000000+00:00'
+  url: https://github.com/VanguardControl/Wolfgate/pull/1035

@@ -181,6 +181,7 @@ wg-contract-crate-name = contract parcel #{$id} for {$destination}
 wg-contract-crate-void-name = empty contract crate
 wg-contract-wreck-name = Wreck (contract #{$id})
 wg-contract-item-examine = [color=#9fd3e0]Contract #{$id}, "{$title}", held by {$holder}. Deliver to {$destination}.[/color]
+wg-contract-item-examine-site = [color=#9fd3e0]Contract #{$id}, "{$title}", held by {$holder}. Set down at {$site} on {$world}.[/color]
 wg-contract-crate-line = {$done ->
     [true] [color=#7fd18b]{$name}: {$have}/{$count}[/color]
    *[false] {$name}: {$have}/{$count}
@@ -197,6 +198,8 @@ wg-contract-parcel-on-pad = Your contract parcel is waiting on the pickup pad by
 
 wg-contract-location-courier = Pick up at {$origin}, deliver to {$destination} ({$km} km).
 wg-contract-location-supply = Fill the manifest parcel by using goods on it; bring it to {$destination} ({$km} km).
+wg-contract-location-supply-outpost = Fill the manifest parcel by using goods on it; set it down at the outpost on {$world}, or on a cargo depot there.
+wg-contract-location-supply-planet = What {$world} grows, gathered on {$world}. Fill the manifest parcel by using goods on it.
 wg-contract-location-bounty = {$active ->
     [true] Target last reported about {$km} km out from {$home}. It shows on the sector radar.
    *[false] Target reported about {$km} km out from {$home}. Exact position on accepting.
@@ -212,6 +215,7 @@ wg-contract-objective-goods = {$active ->
    *[false] Pack {$count} {$name}
 }
 wg-contract-objective-crate = Bring the full parcel aboard {$destination}
+wg-contract-objective-crate-planet = Set the full parcel down at a cargo depot or outpost on {$world}, or bring it aboard {$destination}
 wg-contract-objective-bounty = Destroy {$target}
 wg-contract-objective-recover = Recover the {$item} from the {$planet ->
     [true] site
@@ -343,4 +347,16 @@ wg-contract-world-unknown = an unknown world
 wg-contract-site-unknown = a site
 wg-contract-objective-construct = Set every kit down on the site, where it unfolds ({$done}/{$count})
 wg-contract-kit-unfolded = "{$title}": {$done} of {$count} kits set up.
+wg-contract-kit-blocked = Something is in the way. The kit needs a clear tile to unfold.
+wg-contract-kit-noresale = Contract property, sealed to its site. No buyer will touch it, and it can't be taken apart.
 wg-contract-receiving-locked = This receiving crate is sealed for the station's own faction.
+
+wg-contract-drop-pod-landed = {$title}: a supply drop pod with your kits has landed by the site, at {$x}, {$y}.
+wg-contract-beacon-stale = This beacon's contract is over. It powers down.
+wg-contract-beacon-not-surface = The balloon needs open sky. Use it out on the surface of the find's world.
+wg-contract-beacon-not-near = { $count ->
+        [0] There's nothing left for this beacon to send up.
+        [one] The find has to be here, within two metres, to go up.
+       *[other] All {$count} finds have to be here, within two metres, to go up.
+    }
+wg-contract-extracted = {$title}: the finds are on their way up. The contractor pays {$percent}% of the fee for the lift.
