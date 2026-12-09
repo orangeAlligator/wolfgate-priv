@@ -157,6 +157,30 @@
         Blunt: 5
     hidden: true
 
+#dog
+- type: entity
+  parent: PlushieVulp
+  id: PPlushieVulp
+  name: vulpkanin plushie
+  suffix: UNFINISHED
+  description: A vulpkanin plushie
+  components:
+  - type: EmitSoundOnUse
+    sound:
+      path: /Audio/Animals/dog_bark1.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      path: /Audio/Animals/fox_squeak.ogg
+  - type: EmitSoundOnLand
+    sound:
+      path: /Audio/Animals/dog_bark3.ogg
+  - type: EmitSoundOnActivate
+    sound:
+      path: /Audio/Animals/dog_bark2.ogg
+  - type: MeleeWeapon
+    soundHit:
+      path: /Audio/_DV/Voice/Vulpkanin/dog_snarl1.ogg
+
 #iris
 - type: entity
   parent: PlushieMoth
