@@ -128,7 +128,6 @@
   id: PPlushieFlorian
   name: first mate plushie
   description: Despite how soft its felted skin is, its hands are made of actual metal. Ouch.
-  suffix: UNFINISHED
   components:
   - type: Sprite
     sprite: _Priv/Entities/Objects/Fun/florianplush.rsi
@@ -147,27 +146,40 @@
       - state: inhand-right
   - type: EmitSoundOnActivate
     sound:
-      path: /Audio/Voice/Moth/moth_chitter.ogg
+      path: /Audio/_Goobstation/Voice/Vox/vox_click.ogg
   - type: EmitSoundOnUse
     sound:
       path: /Audio/Voice/Moth/moth_chitter.ogg
+  - type: EmitSoundOnCollide
+    sound:
+      collection: FlorianScreams
+  - type: Food
+    requiresSpecialDigestion: true
+    useSound:
+      collection: FlorianScreams
   - type: MeleeWeapon
+    attackRate: 5
+    sound:
+      collection: FlorianScreams
     damage:
       types:
-        Blunt: 5
+        Blunt: 1
     hidden: true
 
 #dog
 - type: entity
-  parent: PlushieVulp
+  parent: BasePlushie
   id: PPlushieVulp
   name: vulpkanin plushie
   suffix: UNFINISHED
-  description: A vulpkanin plushie
+  description: Bites.
   components:
+  - type: Sprite
+    sprite: _Priv/Entities/Objects/Fun/halleyplush.rsi
+    state: icon
   - type: EmitSoundOnUse
     sound:
-      path: /Audio/Animals/dog_bark1.ogg
+      collection: DogBarks
   - type: EmitSoundOnCollide
     sound:
       path: /Audio/Animals/fox_squeak.ogg
@@ -176,10 +188,14 @@
       path: /Audio/Animals/dog_bark3.ogg
   - type: EmitSoundOnActivate
     sound:
-      path: /Audio/Animals/dog_bark2.ogg
+      collection: DogBarks
   - type: MeleeWeapon
+    attackRate: 10
+    damage:
+      types:
+        Slash: 0.5
     soundHit:
-      path: /Audio/_DV/Voice/Vulpkanin/dog_snarl1.ogg
+      collection: DogGrowls
 
 #iris
 - type: entity
@@ -205,21 +221,21 @@
       - state: inhand-right
   - type: MeleeWeapon
     soundHit:
-      path: /Audio/_FarHorizons/Voice/Moth/moth_squeak.ogg
+      path: /Audio/Voice/Moth/moth_squeak.ogg
     damage:
       types:
         Blunt: 5
     hidden: true
   - type: EmitSoundOnCollide
     sound:
-      path: /Audio/_FarHorizons/Voice/Moth/moth_scream.ogg
+      path: /Audio/Voice/Moth/moth_scream.ogg
   - type: Food
     requiresSpecialDigestion: true
     useSound:
-      path: /Audio/_FarHorizons/Voice/Moth/moth_scream.ogg
+      path: /Audio/Voice/Moth/moth_scream.ogg
   - type: EmitSoundOnLand
     sound:
-      path: /Audio/_FarHorizons/Voice/Moth/moth_cry.ogg
+      path: /Audio/Voice/Moth/moth_squeak.ogg
 
 #kirin
 - type: entity

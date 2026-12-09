@@ -1,0 +1,23 @@
+- type: soundCollection
+  id: DogBarks
+  files:
+  - /Audio/Animals/dog_bark1.ogg
+  - /Audio/Animals/dog_bark2.ogg
+  - /Audio/Animals/dog_bark3.ogg
+
+- type: soundCollection
+  id: DogGrowls
+  files:
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl1.ogg
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl2.ogg
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl3.ogg
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl4.ogg
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl5.ogg
+  - /Audio/_DV/Voice/Vulpkanin/dog_growl6.ogg
+  - /Audio/_WG/EmoteVoices/Laugh/skrelllaugh2.ogg
+
+- type: soundCollection
+  id: FlorianScreams
+  files:
+  - /Audio/Voice/Human/malescream_2.ogg
+  - /Audio/Voice/Human/malescream_5.ogg
